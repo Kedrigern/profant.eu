@@ -4,12 +4,12 @@ draft: true
 extra:
   author: Ondřej Profant
   comments: true
-  img: 
+
   layout: post
 taxonomies:
   categories:
   - vlada
-  tags:
+
 title: "Střípky z vlady"
 ---
 

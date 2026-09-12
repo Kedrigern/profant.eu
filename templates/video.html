@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 
+{% block content %}
 <article class="page post" itemtype="https://schema.org/Article" itemscope>
     <div class="row">
         <div class="col-12 col">
@@ -38,7 +39,7 @@
                 />
                 <i>{{ page.date | date(format="%d. %m. %Y") }}</i> &mdash;
                 <span itemprop="description"
-                    >{{ page.excerpt | strip_html }}</span
+                    >{{ page.excerpt | striptags }}</span
                 >
             </p>
 
@@ -46,11 +47,6 @@
                 {{ page.content | replace(from=page.summary, to="") | safe }}
             </div>
 
-            {% if page.comments %}
-            <div class="post__comments">
-                {% include "partials/disqus.html" %}
-            </div>
-            {% endif %}
         </div>
 
         <div class="col-md-4 col show-for-medium">
@@ -58,3 +54,4 @@
         </div>
     </div>
 </article>
+{% endblock content %}

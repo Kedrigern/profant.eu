@@ -28,6 +28,6 @@ LinuxDays - Od základních registrů až k portálu občana. Aneb český egove
 
 Jaké jsou pilíře egovernmentu v České republice? Máme dobře našlápnuto, tak proč to jde tak ztuha? K čemu slouží Datové schránku, NIA či základní registry? Jak je budoucnost egovernmentu v ČR.
 
-[Prezentace]({{ '/assets/pdf/Ondrej_Profant-E_government_v_Cesku.pdf' | base_url }}).
+[Prezentace]({{ get_url(path="assets/pdf/Ondrej_Profant-E_government_v_Cesku.pdf") }}).
 
-![Egov schéma]({{ '/assets/img/posts/egov-schema.jpg' | base_url }})
+![Egov schéma]({{ get_url(path="assets/img/posts/egov-schema.jpg") }})

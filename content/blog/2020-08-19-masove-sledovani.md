@@ -25,7 +25,7 @@ Před hrozbami a nástroji masového sledování [varují Piráti od svého vzni
 
 Nedá se ale prohlásit, že by se nám dařilo tento nebezpečný jev zastavit, vždy se jej podaří tak nanejvýše zbrzdit. Všudypřítomné vyvolávání strachu a nedůvěry -- ať z důvodů války proti terorismu nebo organizovanému zločinu, migrační krizi nebo předcházení sociálním nepokojům -- přikrmuje ve společnosti poptávku po nějakém zaručeném řešení, které by zvýšilo veřejnou bezpečnost a ochranu státu a jeho občanů.
 
-{% note() %}
+{% <note> %}
 **ECHELON**  
 Masivní šmírovací projekt aliance "Pětí očí" (tedy zpravodajských služeb Austrálie, Kanady, Nového Zélandu, Spojeného království a Spojených států), který je už od Studené války využíván pro zachycování a odposlouchávání soukromých komunikací. ECHELON byl v minulosti prokazatelně využíván i pro průmyslovou špionáž.  
 **Golden Shield Project**  
@@ -40,7 +40,7 @@ Mezinárodní sledovací program ve správě NSA, jehož cílem je získání p�
 Projekt britského komunikačního ústředí (GCHQ), které v úzké spolupráci s americkou NSA vede vlastní projekt masivního šmírování. Stejně jako v případě projektů NSA dochází ze strany GCHQ k systematickému narušování soukromí uživatelů internetu a následnému neoprávněnému zpracování jejich osobních dat.  
 **SORM**  
 Ruský systém a právní rámec pro operativní sledování, který po telekomunikačních operátorech vyžaduje instalaci hardware a software usnadňující tajné službě FSB monitorování komunikací. Obrovský zásah do práva na soukromí, který SORM umožňuje, odsoudil v roce 2015 Evropský soud pro lidská práva jako porušení Evropské úmluvy o lidských právech.
-{% end %}
+{% </note> %}
 
 Tyto úvahy jsou však naprosto liché a zrádné. Je třeba si uvědomit, že všudypřítomné sledovací systémy k vyšší bezpečnosti nepřispívají. Naopak vytvářejí další riziková místa a prostředky, které narušují soukromí jednotlivců, čímž jejich bezpečí pouze ohrožují. Člověk má právo na své soukromí, má právo i na svou anonymitu. Veškeré sledovací prostředky a techniky musí být pod bedlivou veřejnou kontrolou a musí existovat dostatečné pojistky proti jejich zneužívání.
 

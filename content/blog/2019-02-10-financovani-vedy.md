@@ -28,10 +28,10 @@ Příprava projektu pro grantovou agenturu vyžaduje desítky, v případě velk
 3. **Údajný konkurenční přínos:**
 Převaha projektového financování měla do výzkumu přinést konkurenci a umožnit, aby se v dříve zkostnatělém prostředí prosadila nová inovativní řešení. Fakticky se grantové přihlášky posuzují stále více podle dosavadního odborného kurikula badatele a podle jeho zkušeností s předchozím řešením projektu. Jinými slovy tak grantová soutěž přispívá spíše ke konzervování současného stavu a potlačení případných badatelských inovací. Dostavil se tak zcela opačný efekt, než jaký byl zamýšlen. Místo otevření vědeckého prostředí dochází k jeho uzavírání. To v situaci, kdy se soutěží o podporu projektu z jediného zdroje (státní rozpočet), spěje k tomu, že se takzvaná konkurence příliš snadno mění v korupci. Toto nastavení vede k podpoře nikoliv těch, kdo obstojí v badatelské konkurenci, nýbrž těch, kdo prokáží nejlepší schopnost získat grant.
 
-{% note() %}
+{% <note> %}
 **Zvláštní problém TAČR**
 Projekty podpořené Technologickou agenturou České republiky suplují poměrně často to, co by měly řešit zakázky ministerstev,  krajů a dalších centrálních institucí. A nejen v programu [BeTa](https://www.tacr.cz/index.php/cz/programy/program-beta.html), ve kterém se tento stav přímo vyžaduje. To ale znamená, že řešení jsou hůře zaměřená, než by byla, kdyby příslušná instituce přesně specifikovala své požadavky.
-{% end %}
+{% </note> %}
 
 Do problému financování českého výzkumu se též výrazně promítá i jeho hodnocení, které se zpravidla odvíjí od tištěných článků nebo vydaných publikací. Na tyto vědecké publikace se pak pochopitelně vztahují autorská práva, případně přímo patentové ochrany. Často se tak vytrácí cenné informace, například detailní data z měření. Daleko lepším a smysluplnějším přístupem by bylo ucelené a volné zveřejňování výsledků výzkumu, které by pak umožňovalo mnohem důkladnější a různorodější metriky hodnocení. Nadějné projekty, které kvůli špatně nastavené grantové politice neuspěly v závodech o peníze, by tak nemusely být odsouzeny k úplnému zániku. 
 

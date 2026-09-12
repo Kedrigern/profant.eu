@@ -1,3 +1,5 @@
 {% extends "base.html" %}
 
-<div class="content-block">{{ content }}</div>
+{% block content %}
+<div class="content-block">{{ page.content | safe }}</div>
+{% endblock content %}

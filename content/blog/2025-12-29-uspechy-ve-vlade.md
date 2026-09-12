@@ -25,7 +25,7 @@ Programové prohlášení vlády v oblasti digitalizace se na podzim 2024 podař
 
 Aby digitalizace fungovala, nelze ji dělat nahodile nebo jen jako doplněk jednoho ministerstva. Prvním krokem proto muselo být zřízení **Digitální a informační agentury (DIA)**. Do té doby digitalizace trpěla pod Ministerstvem vnitra, které často odklánělo finance jinam a brzdilo meziresortní spolupráci.
 
-{% note() %}**DIA:** Digitální a informační agentura vznikla jako ústřední orgán státní správy. Její rolí je koncepční řízení a pomoc ostatním úřadům. Díky vlastnímu rozpočtu není závislá na prioritách silových resortů a může digitalizaci řídit koncepčně.{% end %}
+{% <note> %}**DIA:** Digitální a informační agentura vznikla jako ústřední orgán státní správy. Její rolí je koncepční řízení a pomoc ostatním úřadům. Díky vlastnímu rozpočtu není závislá na prioritách silových resortů a může digitalizaci řídit koncepčně.{% </note> %}
 
 Vznikem DIA získala digitalizace jasné vedení. Agentura pomáhá resortům s architekturou a centrálními systémy. Konkrétním příkladem jsou digitální přihlášky na střední školy (DIPSY). Bez asistence DIA s legislativou, napojením na centrální systémy a testováním výkonu by se v roce 2024 přihlášky podávaly stále papírově. DIA také hlídá, aby se nepotkaly termíny daňových přiznání s jinými povinnostmi a systémy pod náporem nekolabovaly.
 
@@ -66,7 +66,7 @@ To mění Jednotný vizuální styl (JVS), který vzešel z veřejné soutěže 
 - Úspory: Úřady už nemusí utrácet za tvorbu nových log pro každý nový projekt.
 - Důvěra: Občan na první pohled pozná, že komunikuje se státem.
 
-{% note() %}Design systém vs. Vizuální styl: Často se to plete. Vizuální styl určuje, "jak to má vypadat" (barvy, písmo, logo). [Design systém](https://designsystem.gov.cz) je technická "stavebnice" pro vývojáře (hotová tlačítka, formuláře, kód), která tento styl automaticky dodržuje. Díky tomu jsou weby nejen hezké, ale i přístupné a levnější na výrobu.{% end %}
+{% <note> %}Design systém vs. Vizuální styl: Často se to plete. Vizuální styl určuje, "jak to má vypadat" (barvy, písmo, logo). [Design systém](https://designsystem.gov.cz) je technická "stavebnice" pro vývojáře (hotová tlačítka, formuláře, kód), která tento styl automaticky dodržuje. Díky tomu jsou weby nejen hezké, ale i přístupné a levnější na výrobu.{% </note> %}
 
 Více o novém vizuálním stylu najdete v [tiskové zprávě](https://digitalnicesko.gov.cz/aktuality/cesko-predstavilo-novy-jednotny-vizualni-styl-stat/).
 

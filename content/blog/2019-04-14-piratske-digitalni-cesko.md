@@ -92,7 +92,7 @@ Usnesení Výboru pro evropské záležitosti, kterými Piráti podpořili šir�
 * [Usnesení č. 22 (31. ledna 2018)](https://www.psp.cz/sqw/text/text2.sqw?idd=143950), které hovoří o certifikaci HW pomocí ENISA.
 * [Usnesení č. 44 (14. března 2018)](https://www.psp.cz/sqw/text/text2.sqw?idd=144581), které hovoří o podpoře děl pod svobodnou licencí a k využívání open-source software a hardware při tvorbě technických norem. Též zdůrazňuje práva daná Listinou základních práv Evropské Unie, především pak právo na soukromí, právo na ochranu osobních údajů.
 * [Usnesení č. 118 (20. června 2018)](https://www.psp.cz/sqw/text/text2.sqw?idd=149346), které vyzývá k zpřístupňování výsledků výzkumu umělé inteligence formou otevřených algoritmů, software, hardware a publikací s otevřeným přístupem;
-{% comment %}* [Usnesení č. 48 (14. března 2018)](https://www.psp.cz/sqw/text/text2.sqw?idd=144584) {% endcomment %}
+{# * [Usnesení č. 48 (14. března 2018)](https://www.psp.cz/sqw/text/text2.sqw?idd=144584) #}
 
 ### 7. Elektronické podpisy aneb jít příkladem
 

@@ -35,6 +35,6 @@ Zcela nepřijatelné chování premiéra je naprosto legitimním důvodem k demo
 
 Vláda v čele s premiérem Babišem by si to měla konečně uvědomit. Tohle nejsou žádné malé protesty, které by jen tak odezněly. Tohle není práce nějakých placených agentů, kteří by využívali lživé kampaně k pošpinění bezúhonného premiéra. Tohle je ryzí občanský nesouhlas, kterému je vhodné naslouchat. Demokracie totiž není jen o volebním rituálu, který se koná jednou za pár let. Demokracie je o občanské angažovanosti. A já jsem rád, že čeští občané svou účastí na protivládních demonstracích ukazují, že jim na naší zemi záleží.
 
-![Na demonstraci na Letné]({{'demonstrace-letna-2.jpg' | prepend: '/assets/img/posts/' | base_url}})
+![Na demonstraci na Letné]({{ get_url(path="assets/img/posts/demonstrace-letna-2.jpg") }})
 
 Demonstrace a demonstrující tedy mají mou podporu, narozdíl od Andreje Babiše a jeho ministrů. Proto se při středečním hlasování o nedůvěře vládě hodlám jasně vyslovit proti dalšímu pokračování Babišova kabinetu.

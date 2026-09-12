@@ -46,11 +46,11 @@
 
 {% if page and page.extra.img %}
     {# 1. Absolutní cesta (uživatel zadal celou URL nebo cestu od kořene) #}
-    {% if page.extra.img is starting_with("http") or page.extra.img is starting_with("/") %}
+    {% if page.extra.img is starting_with(pat="http") or page.extra.img is starting_with(pat="/") %}
          {% set og_image = page.extra.img %}
 
     {# 2. Cesta s podsložkou (uživatel zadal 'posts/obrazek.jpg') #}
-    {% elif page.extra.img is starting_with("posts/") %}
+    {% elif page.extra.img is starting_with(pat="posts/") %}
          {% set og_image = "/assets/img/" ~ page.extra.img %}
 
     {# 3. Pouze název souboru (uživatel zadal 'obrazek.jpg') #}

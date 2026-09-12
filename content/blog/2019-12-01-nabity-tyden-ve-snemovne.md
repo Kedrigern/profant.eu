@@ -32,7 +32,7 @@ skupinu čekalo ocenění za Zákon o právu na digitální službu. Tento záko
 Ústavně-právní výbor doporučil ke schválení ve znění postoupeném poslaneckou sněmovnou,
 čili bez dalších komplikací.
 
-![Foto z ČSÚ a z předávání Egovernment The best]({{'csu-egov.jpg' | prepend: '/assets/img/posts/' | base_url}})
+![Foto z ČSÚ a z předávání Egovernment The best]({{ get_url(path="assets/img/posts/csu-egov.jpg") }})
 
 V **úterý** prošly 2. čtením dva důležité **digitalizační zákony**.
 
@@ -94,7 +94,7 @@ V **sobotu** jsem si dal trochu odpočinku. Zajel jsem se podívat do Zbiroha na
 který je pojízdným muzeem Československých legii. Co tenkrát dokázaly Československé legie
 je opravdu neuvěřitelné.
 
-![Fotka OP s legiovlakem]({{'legiovlak.jpg' | prepend: '/assets/img/posts/' | base_url}})
+![Fotka OP s legiovlakem]({{ get_url(path="assets/img/posts/legiovlak.jpg") }})
 
 Večer jsem si dal výbornou únikovou hru Nautilus. Mohu jen doporučit.
 

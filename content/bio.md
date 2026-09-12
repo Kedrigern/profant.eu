@@ -30,7 +30,7 @@ Po skončení střední školy jsem dále studoval na Matematicko-fyzikální fa
 
 Odjakživa jsem věřil tomu, že politika má být o dialogu a co nejširší participaci. K tomuto přesvědčení mě vedly závěry mnoha antických i moderních filosofů a hlavně způsob fungování open source komunit. Nebylo proto žádným překvapením, že mé nadšení pro nové technologie a hlavně nové pojetí politiky mě přivedlo k Pirátům.
 
-{{ img(src="/assets/img/bio-obrazek1.jpg", alt="alt text", title="V pirátském kostýmu", align="right") }}
+{{ <img src="assets/img/bio-obrazek1.jpg" alt="alt text" title="V pirátském kostýmu" align="right" /> }}
 
 [Fenomén Pirátských stran](https://cs.wikipedia.org/wiki/Pir%C3%A1tsk%C3%A1_politika) jsem sledoval již od jeho počátku v roce 2006, kdy byla založena [Švédská pirátská strana](https://cs.wikipedia.org/wiki/Pir%C3%A1tsk%C3%A1_strana_(%C5%A0v%C3%A9dsko)), která byla první svého druhu na světě. V následujících letech byly založeny Pirátské strany po celém světě, v roce 2009 i v České republice.
 
@@ -39,11 +39,11 @@ Odjakživa jsem věřil tomu, že politika má být o dialogu a co nejširší p
 
 ### Vstup do politiky
 
-{{ img(src="/assets/img/bio-obrazek2.jpg", alt="alt text", title="Kontaktní kampaň") }}
+{{ <img src="assets/img/bio-obrazek2.jpg" alt="alt text" title="Kontaktní kampaň" /> }}
 
 Jako rodilý Pražan jsem vždy intenzivně zajímal o politiku hlavního města a jeho městských částí. Ještě jako občan a aktivista jsem se angažoval v protestech proti předraženým veřejným zakázkám nebo různým pochybným developerským projektům. V roce 2014 jsem se jako předseda pražských Pirátů podílel na kampani do Zastupitelstva hlavního města Prahy, kam jsem byl i zvolen. Začala pro mě zcela nová etapa, kdy jsem se začal politice věnovat naplno. Přesto jsem se nadále snažil dodržovat ideály otevřenosti a sdílení, na kterých je Pirátská strana postavena.
 
-{{ img(src="/assets/img/bio-obrazek3.jpg", alt="alt text", title="Na zasedání ZHMP", align="right") }}
+{{ <img src="assets/img/bio-obrazek3.jpg" alt="alt text" title="Na zasedání ZHMP" align="right" /> }}
 
 Na Magistrátě jsem se věnoval řadě témat. Do mé odbornosti spadala informatika, v této oblasti se mi podařilo z pozice člena [Komise Rady hl. m. Prahy pro ICT](http://www.praha.eu/jnp/cz/o_meste/primator_a_volene_organy/rada/komise_rady/index.html?commissionId=30405) prosadit do strategického dokumentu města pro rozvoj informačních technologí větší důraz na využívání otevřených řešení a na vyvarování se chyb z minulosti. Obzvláště hrdý jsem na prosazení [otevřených dat](http://opendata.praha.eu/), která Praha nyní poskytuje ve vysoké kvalitě.
 
@@ -55,7 +55,7 @@ Věnoval jsem se však i jiným tématům než pouze informatice. Například js
 
 Ve volbách v roce 2017 jsem byl po úžasném úspěchu pirátské volební kampaně zvolen do Poslanecké sněmovny. Stal jsem se členem Výboru pro veřejnou správu, kde se i nadále hodlám věnovat problematice informačních technologií a digitalizaci veřejné správy.
 
-{{ img(src="/assets/img/uspechy/poslanec.jpg", alt="alt text", title="V Poslanecké sněmovně") }}
+{{ <img src="assets/img/uspechy/poslanec.jpg" alt="alt text" title="V Poslanecké sněmovně" /> }}
 
 Jako poslanec si kladu za cíl se zodpovědně připravovat na jednání pléna a výborů. Protože jsem příznivcem tvrdých dat a faktů, hodlám se vždy se všemi návrhy pečlivě seznámit, než se rozhodnu, zdali je mám podpořit. Zároveň chci zůstat dostupným politikem, se kterým je možné si sjednat schůzku a předat mu své podněty.
 

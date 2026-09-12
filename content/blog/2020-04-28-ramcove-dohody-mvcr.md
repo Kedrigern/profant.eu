@@ -26,10 +26,10 @@ Touto formou centrálního nákupu tak dochází k nežádoucí fixaci tržního
 
 Tento přístup škodí dokonce i konkurenci mezi zmíněnými třemi dodavateli, jelikož nejsou motivováni nabízet a propagovat ve veřejné správě vzájemně konkurenční produkty. Kdyby neudržovali status quo, tak by totiž mohli přijít o tato zlatá vejce, které rámcové dohody představují. Příkladem může být virtualizační software, který nabízí VMware i Microsoft, ale ve veřejné správě se setkáme téměř výhradně s VMware.
 
-{% note() %}
+{% <note> %}
 Umíte si představit, že by stát nakupoval jen automobily jedné zahraniční značky? Všechny zbylé značky by měly horší zacházení.  
 Přesně to se stalo v oblasti IT. Ministerstvo vnitra si vybralo 5  značek s těmi uzavřelo velkorysé rámcové dohody a ostatní nemají nic.
-{% end %}
+{% </note> %}
 
 Tržní mechanismy neslouží jen ke snížení ceny a lepší uživatelské přívětivosti, pochopitelně ovlivňují i bezpečnost. Pokud je software zatížen příliš mnoha bezpečnostními přešlapy, tak zájem trhu poleví. To se však v tomto případě nemůže stát. Příkladem může být bezpečnostní chyba zveřejněná minulý týden, v rámci které lze získat administrátorská práva právě u VMware ([CVE-2020-3952](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2020-3952)). Hlavním problémem z pohledu bezpečnosti je však monokultura napříč celou veřejnou správou, která je snadno napadnutelná jako celek. Pokud je monokultura ještě navíc uzavřená, tak je nemožné pomoci opravit kritické chyby (například v případě krachu tvůrce se může stát, že není žádná legální možnost opravit chybu v programu).
 

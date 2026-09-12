@@ -12,8 +12,16 @@
     {%- for page in pages %}
     <entry xml:lang="{{ page.lang | default(value=config.default_language) }}">
         <title>{{ page.title }}</title>
+        {% if page.date %}
         <published>{{ page.date | date(format="%Y-%m-%dT%H:%M:%S%:z") }}</published>
-        <updated>{{ page.updated | default(value=page.date) | date(format="%Y-%m-%dT%H:%M:%S%:z") }}</updated>
+        {% endif %}
+        {% if page.updated %}
+        <updated>{{ page.updated | date(format="%Y-%m-%dT%H:%M:%S%:z") }}</updated>
+        {% elif page.date %}
+        <updated>{{ page.date | date(format="%Y-%m-%dT%H:%M:%S%:z") }}</updated>
+        {% else %}
+        <updated>{{ last_updated | date(format="%Y-%m-%dT%H:%M:%S%:z") }}</updated>
+        {% endif %}
         <link href="{{ page.permalink | safe }}" type="text/html"/>
         <id>{{ page.permalink | safe }}</id>
         <summary type="html"><![CDATA[{{ page.summary | default(value=page.description | default(value="")) | safe }}]]></summary>

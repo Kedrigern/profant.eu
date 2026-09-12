@@ -1,0 +1,33 @@
+{% component note() %}
+<aside class="article-note float-md-end ms-md-4 mb-3 p-3 bg-body-tertiary border rounded shadow-sm col-md-5 col-12">
+    <div class="fw-bold border-bottom pb-2 mb-2 text-muted small text-uppercase">
+        <i class="fa fa-info-circle me-1"></i> Info
+    </div>
+    <div class="note-content small">
+        {{ body | markdown | safe }}
+    </div>
+</aside>
+{% endcomponent note %}
+
+{% component img(src, alt="", title="", align="center") %}
+{% set img_class = "img-fluid rounded shadow-sm mb-3" %}
+{% set figure_class = "d-block mb-3" %}
+{% if align == "right" %}
+    {% set figure_class = figure_class ~ " float-md-end ms-md-4 col-md-5" %}
+{% elif align == "left" %}
+    {% set figure_class = figure_class ~ " float-md-start me-md-4 col-md-5" %}
+{% else %}
+    {% set figure_class = figure_class ~ " mx-auto" %}
+{% endif %}
+{% if src is starting_with(pat="http") %}
+    {% set final_src = src %}
+{% else %}
+    {% set final_src = get_url(path=src) %}
+{% endif %}
+<figure class="{{ figure_class }}">
+    <img src="{{ final_src }}" alt="{{ alt }}" class="{{ img_class }} w-100" />
+    {% if title %}
+    <figcaption class="figure-caption text-center">{{ title }}</figcaption>
+    {% endif %}
+</figure>
+{% endcomponent img %}

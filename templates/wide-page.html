@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 
+{% block content %}
 <div class="page">
     <div class="row">
         <div class="col-12 col">
@@ -8,6 +9,7 @@
     </div>
 
     <div class="row row--wide">
-        <div class="column col-12">{{ content }}</div>
+        <div class="column col-12">{{ page.content | safe }}</div>
     </div>
 </div>
+{% endblock content %}
