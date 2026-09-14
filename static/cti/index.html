@@ -3,52 +3,238 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow, noarchive">
-<title>Academic Audio Reader</title>
+<title>Theory of Work — Audio Reader</title>
 <style>
-:root{color-scheme:light dark;--bg:#f5f3ef;--paper:#fffdfa;--ink:#25231f;--muted:#777168;--line:#ddd7cf;--accent:#8b5e3c;--active:#f3e6d7}
-@media (prefers-color-scheme:dark){:root{--bg:#191816;--paper:#22211e;--ink:#eee9e1;--muted:#aaa39a;--line:#3a3732;--accent:#d1a47b;--active:#3a2f26}}
-*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.65}
-.shell{max-width:960px;margin:0 auto;padding:28px 18px 80px}.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 90%, transparent);backdrop-filter:blur(12px);padding:10px 0 14px;border-bottom:1px solid var(--line)}
-.title{font:600 1.05rem system-ui,sans-serif;margin:0 0 8px}.playerrow{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center}audio{width:100%}.time{font:600 .85rem ui-monospace,monospace;color:var(--muted);min-width:120px;text-align:right}
-.controls{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.controls button{border:1px solid var(--line);background:var(--paper);color:var(--ink);padding:6px 10px;border-radius:9px;font:500 .82rem system-ui,sans-serif;cursor:pointer}.controls button:hover{border-color:var(--accent)}
-.paper{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:34px 38px;margin-top:22px;box-shadow:0 10px 28px rgba(0,0,0,.05)}
-.seg{position:relative;border-radius:10px;padding:7px 10px;margin:2px -10px;transition:background .2s,box-shadow .2s;cursor:pointer;font-weight:400}.seg:hover{background:color-mix(in srgb,var(--active) 55%, transparent)}.seg.active{background:var(--active);box-shadow:inset 4px 0 0 var(--accent)}
-.seg.heading{font-weight:700;font-size:1.18rem;margin-top:22px}.seg[data-level='roman']{font-size:1.35rem}.stamp{display:none;float:right;margin-left:10px;color:var(--muted);font:500 .75rem ui-monospace,monospace}.edit .stamp{display:inline}.hint{font:400 .82rem system-ui,sans-serif;color:var(--muted);margin-top:8px}
-@media(max-width:640px){.paper{padding:22px 18px}.playerrow{grid-template-columns:1fr}.time{text-align:left}.shell{padding:12px 10px 50px}}
+:root {
+  color-scheme: light dark;
+  --bg: #f5f4f0;
+  --panel: rgba(255,255,255,.88);
+  --text: #202124;
+  --muted: #6f706f;
+  --line: #d8d5cf;
+  --active: #fff1b8;
+  --active-border: #d09b00;
+  --accent: #4d5c73;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg:#171817; --panel:rgba(31,32,31,.92); --text:#ecebe6; --muted:#aaa9a3;
+    --line:#41423f; --active:#4c4320; --active-border:#e3b847; --accent:#aab8cc;
+  }
+}
+* { box-sizing:border-box; }
+body {
+  margin:0; background:var(--bg); color:var(--text);
+  font-family: ui-serif, Georgia, Cambria, "Times New Roman", serif;
+  line-height:1.68;
+}
+.wrap { max-width: 980px; margin:0 auto; padding: 0 22px 80px; }
+.player {
+  position:sticky; top:0; z-index:20; margin:0 -22px 28px; padding:15px 22px 13px;
+  background:var(--panel); backdrop-filter: blur(12px);
+  border-bottom:1px solid var(--line);
+  font-family: ui-sans-serif, system-ui, sans-serif;
+}
+.player-row { display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+audio { width:min(100%, 650px); flex:1 1 520px; }
+button, select {
+  border:1px solid var(--line); background:transparent; color:var(--text);
+  padding:8px 11px; border-radius:8px; font:inherit; cursor:pointer;
+}
+button:hover { border-color:var(--accent); }
+.meta { margin-top:7px; display:flex; gap:14px; align-items:center; color:var(--muted); font-size:.88rem; }
+h1 { font-size:2rem; margin:34px 0 6px; }
+.subtitle { color:var(--muted); margin:0 0 26px; font-family:ui-sans-serif,system-ui,sans-serif; }
+.block {
+  position:relative; margin:0 0 1.15em; padding:7px 12px 7px 15px;
+  border-left:3px solid transparent; border-radius:5px;
+  transition:background .15s ease,border-color .15s ease;
+}
+.block.seekable { cursor:pointer; }
+.block.seekable:hover { background:color-mix(in srgb,var(--active) 35%,transparent); }
+.block.active {
+  background:var(--active); border-left-color:var(--active-border);
+}
+.section {
+  font-family:ui-sans-serif,system-ui,sans-serif;
+  font-weight:700; letter-spacing:.06em; font-size:1.25rem;
+  margin:2.1em 0 .7em; padding:0;
+}
+.subheading {
+  font-family:ui-sans-serif,system-ui,sans-serif;
+  font-weight:700; font-size:1.05rem;
+  margin:1.8em 0 .65em; padding:0;
+}
+.time {
+  display:none; position:absolute; right:8px; top:8px;
+  color:var(--muted); font:12px ui-monospace,SFMono-Regular,monospace;
+}
+.adjust .time { display:block; }
+.adjust .block.seekable { padding-right:78px; }
+.adjust-toolbar {
+  display:none; margin-top:8px; gap:6px; align-items:center;
+  font-family:ui-sans-serif,system-ui,sans-serif;
+}
+.adjust .adjust-toolbar { display:flex; }
+.small { font-size:.82rem; padding:5px 8px; }
+.note {
+  margin:20px 0 0; color:var(--muted); font-size:.92rem;
+  font-family:ui-sans-serif,system-ui,sans-serif;
+}
 </style>
 </head>
 <body>
-<div class="shell">
-  <div class="top">
-    <div class="title">Academic Audio Reader</div>
-    <div class="playerrow"><audio id="audio" controls preload="metadata" src="/cti/audio.mp3"></audio><div class="time" id="clock">00:00 / 00:00</div></div>
-    <div class="controls">
-      <button id="back">−10 s</button><button id="forward">+10 s</button><button id="rate">1.0×</button><button id="follow">Follow: on</button><button id="edit">Adjust sync</button><button id="reset" hidden>Reset sync</button>
+<div class="wrap">
+  <div class="player">
+    <div class="player-row">
+      <audio id="audio" controls preload="metadata" src="cti/audio.m4a"></audio>
+      <button id="back">−10 s</button>
+      <button id="forward">+10 s</button>
+      <select id="speed" aria-label="Playback speed">
+        <option value="0.8">0.8×</option>
+        <option value="0.9">0.9×</option>
+        <option value="1" selected>1×</option>
+        <option value="1.1">1.1×</option>
+        <option value="1.25">1.25×</option>
+        <option value="1.5">1.5×</option>
+      </select>
+      <button id="adjustBtn">Adjust sync</button>
     </div>
-    <div class="hint" id="hint">Click any paragraph to jump slightly before it begins. The current paragraph is highlighted automatically.</div>
+    <div class="meta">
+      <span id="clock">00:00 / 14:18</span>
+      <span>Click a paragraph to jump 1 second before its actual start.</span>
+    </div>
   </div>
-  <main class="paper" id="paper"></main>
+
+  <h1>Theory of Work</h1>
+  <p class="subtitle">Audio-synchronised reading edition — refined final-section alignment</p>
+  <main id="text"></main>
+  <p class="note">Sync corrections made in “Adjust sync” are stored only in this browser.</p>
 </div>
+
 <script>
-const baseSegments=[{"type": "paragraph", "text": "The Frankfurt School rarely addressed the topic of labour in its monographic studies; at the same time, the Young Hegelian concept of ‘alienated labour’ represented a key concept upon which it based the relationship between theory and critique. (I) It was therefore with a radical redefinition of the concept of labour that Jürgen Habermas began to transform the Frankfurt School's legacy in the late 1960s and 1970s. The sharp accent of labour as instrumental action enabled him to emphasise the distinctiveness of the political sphere. (II) At the same time, there was an increased risk of reducing labour to productive labour alone and of marginalising reproductive labour. Together with the need to reflect on the disintegrative effects of the ‘end of the society of labouring’, has given rise in recent decades to new attempts to reconceptualise labour within the context of critical theory. (III)", "words": 144, "start": 0.0}, {"type": "paragraph", "text": "In this short paper, we do not attempt to summarise the discussions—as interesting as they are extensive—that have accompanied and shaped these transformations in the conception of Labour; we focus solely on presenting the main lines of reasoning behind these changes.", "words": 43, "start": 55.91}, {"type": "heading", "text": "I.", "words": 1, "start": 73.47}, {"type": "paragraph", "text": "If the starving do not generate effective demand, then hunger itself is not a reason to produce goods to satisfy it. Producing for the unemployed masses, who are clearly unable to pay, would thus 'contravene the economic and religious law without which order could not be maintained: 'He who does not work shall not eat.' One must therefore work, even though technological development, driven by capitalist competition, has rendered the labour of most people superfluous from a market perspective. After all, without 'the labour of others' and the power to dispose of this others’ labour, the order of exploitation and domination could not be maintained.", "words": 105, "start": 73.48}, {"type": "paragraph", "text": "Max Horkheimer, the author of this reflection, was convinced that authoritarian regimes were best placed to resolve this contradiction between the superfluity of labour and the need to compel people to work – a view that was, at the time these texts were written (1939–1943), presumably correct. These regimes replaced the market's regulatory function with bureaucracy and discipline, mobilising employment opportunities that satisfied more pressing social needs (in the eyes of the totalitarian regime, at least: Hitler's motorways, Soviet electrification, etc.). Such opportunities are never created in the area of production of consumer goods, thereby perpetuating scarcity ('hunger'). Nevertheless,  the totalitarian ideologies of 'work for the fatherland' (fascism) or 'work for world socialism' (communism), which legitimize even the most alienating and meaningless drudgery, are now hopelessly outdated. Contemporary, formally market-based societies offer a far more effective solution to the contradiction between redundancy and the need to enforce labour: the massive growth of 'bullshit jobs', combined with every employee's internalised anxiety — not about whether their work will be replaced by advanced technology or AI, but when.", "words": 175, "start": 112.72}, {"type": "paragraph", "text": "Superfluous labour carried out solely as a necessary condition for the exploitation and domination over people represents, perhaps, the furthest point to which the tradition of the Marxist, Young Hegelian conception of alienated labour under capitalism can be taken. This concept is based on a 'conscious contradiction' between the [our, human] world we know to be 'a product of human labour, the form of organisation humanity gives itself in our epoch according to its historically developed capacity', and the world that is not a world of people, but 'the world of capital, where society can be likened to inhuman natural processes and mere mechanisms'.", "words": 104, "start": 190.1}, {"type": "paragraph", "text": "The human world is not a product of labour, since we are not surrounded exclusively by the results of human toil and must even purify the air and water before consuming them. We create our 'human' world because we satisfy our needs through work. By using tools and aiming to achieve a specific result, we transform a natural object into something that satisfies our needs. Only through this mediation do humans stop following instinctive impulses passively and gain the distance that enables them to take a stance towards themselves. In other words, they can create and realise themselves and their world freely and universally.", "words": 104, "start": 231.15}, {"type": "paragraph", "text": "The diversity and refinement of human needs entail their socialisation through the division of labour and the exchange of products. Without the objectification of the world and of essential human powers, neither culture nor reciprocity in the form of recognition of the other (Hegel) nor beauty (Marx) would exist. At the same time, the division of labour and the exchange of its products necessarily entail the alienation of these products and the establishment of property. The objectification and externalisation of human powers and lives result in their fixation in things — for example, the transformation of 'human beings' into 'human resources' — and in reification and in alienation. The result is a world that is not a world of people, but a world of capital.", "words": 123, "start": 270.51}, {"type": "paragraph", "text": "Since the early days of critical theory in the 1930s, the concept of alienated labour has served as a highly useful heuristic hypothesis, enabling compelling and subtle analyses of the pathologies of contemporary society: from the ascetic ideology of labour (Horkheimer 1929) through the reification of art as a tool for increasing labour productivity (Kracauer 1930), labour as a source of repressive happiness (Marcuse; the 1960s), to the ideologisation of labour in the form of repressive recognition (the virtue of Uncle Tom as a ‘good negro’, Honneth 2010); and on to a critique of the repressive aestheticisation of women's labour and the labour of minorities (see Honneth 2023).  At the same time, however, the Young Hegelian conception of the term Labour was increasingly being called into question. Due to space limitations, we will mention only two of the many difficulties involved, which we believe contributed most to the turning point.", "words": 150, "start": 317.28}, {"type": "heading", "text": "1. Questioning the emancipatory aim of criticism:", "words": 7, "start": 381.28}, {"type": "paragraph", "text": "Marx’s original conception made it possible to endure the contradiction between the two worlds through the conviction that reconciliation would be achieved by means of a revolution that was within sight, and through the belief in the proletariat as both the addressee of the theoretical critique of alienated labour and the revolutionary agent of its realisation. In the second half of the 1930s, Horkheimer and Marcuse both identified the German Revolution (1918) as the moment when the proletariat ‘lost the capacity to change the world’. Following revolutions in which the proletariat triumphed only to squander its victory, capitalist society appropriated its own historical negation. This resulted in a 'period of new barbarism' inserted between the full development of capitalist contradictions and their active revolutionary recognition- a period with no end in sight. Without the expected revolutionary solution, the concept of alienated labour can only lead to hopelessness. Whilst it continues to outline the emancipatory aim of critique as overcoming the contradiction between 'what people and things can be and what they actually are', this is only a gulf between the two that can be surmounted if criticism finds a new social addressee who will put it into practice.", "words": 198, "start": 384.32}, {"type": "heading", "text": "2. Reformist politics", "words": 3, "start": 464.69}, {"type": "paragraph", "text": "In The Authoritarian State, Horkheimer outlines, all too convincingly, the transformation of trade unions and parties representing the interests of the working class into corporations that ensure the integration of those interests into the existing capitalist system, with the potential to foster a drift towards authoritarianism. As late as 1977, Marcuse still echoed this once-shared stance of the Frankfurt School: The fact that “reformist parties ensure the stabilisation of the existing system” – with its potential to descend into fascism – “does not alter the fact that bourgeois democracies are infinitely better than fascism”. It seems that confidence in the ability of reformist politics – particularly an alienated party system and the institutional representation of labour – to resolve the contradictions of alienated labour cannot be effectively built on the foundations of Young Hegelian Marxism. At most, all that remains is the hope hidden in the revolts that periodically flare up, fuelled not by political protest, which has become normalised in late capitalism, but by 'existential protest'.", "words": 163, "start": 464.7}, {"type": "heading", "text": "II.", "words": 1, "start": 533.89}, {"type": "paragraph", "text": "Since the late 1960s, Jürgen Habermas has been redefining the concept of labour. Within the German tradition of critical theory, he began – unsurprisingly – with a return to Hegel. He emphasised the instrumental nature of labour, whereby the worker uses tools, skills and techniques in such a way (in Habermas’s view, only in this way) that he ‘produces the thing as it ought to be and in his subjective actions ,encounters no resistance to the end he is pursuing’,  Habermas then shifted the focus to two further constituents of Hegel’s ‘real spirit’: speech (symbolic representation) and the family (interaction). The distinction between labour and communicative action is very stark. For example, the realisation of equal participation in citizenship is still threatened by exclusion resulting from the fragmentation of labour into monotonous, mind-numbing tasks. Nevertheless, if the 'experience of a capitalistically instrumentalised working activity' motivates a 'justified desire for autonomy in the workplace', then transforming this desire into a demand for normative regulation in the interests of civic participation does indeed 'follow the logic of practical discourse' (i.e. communicative action).", "words": 179, "start": 533.9}, {"type": "paragraph", "text": "This shift enabled Habermas to view industrial citizenship as a historical achievement. Later, in the 1980s, he interpreted the crisis of the welfare state as the emergence of the structural contradiction inherent in the temporary compromise between labour and capital. He regarded the crisis itself as a political problem to be solved politically. This fostered his openness towards the theses on the 'end of the labouring society' put forward by Offe and Gorz, namely that labour is ceasing to be the focal point of society, losing its emancipatory potential and its status as the defining source of civic dignity and self-realisation. In this context, Habermas speaks of the 'exhaustion of the utopia of the labouring society'.", "words": 116, "start": 607.32}, {"type": "paragraph", "text": "There is not enough space here to summarise the major objections raised against Habermas' redefinition of labour, which are often highly thought-provoking—for example, the arguments put forward by Agnes Heller and Anthony Giddens.", "words": 34, "start": 653.59}, {"type": "heading", "text": "III.", "words": 1, "start": 670.62}, {"type": "paragraph", "text": "Our focus will be on the problem of abstract labour, and indeed the only form of labour that Habermas considers. From the 1970s, the dichotomy 'socially abstract labour' – that is, labour whose socialisation has taken place through its market realisation – and 'concrete labour' – labour that does not enter into market competition and is thus confined to the needs of the local, lived microsphere of the family, neighbourhood, estate, etc. – began to be overshadowed by the distinction between 'productive labour' – that is, labour that produces [marketable] goods – and 'reproductive labour' – that is, the care involved in the reproduction of the working individual's labour power and the broader conditions for the reproduction of the labour force, today the reproduction of life, not only human life.", "words": 123, "start": 670.63}, {"type": "paragraph", "text": "What was originally a feminist impulse has become intertwined with a critique of 'Black labour' and 'colonial labour' in the contemporary imagination. In response to this shift, the emancipatory framework of critical theory calls for constant critique of public discourses and its transformation towards openness, which not only enables the expansion of real citizenship but also offers marginalised groups the opportunity to confidently weave their experiences into the universal, rather than dissolving them into it. While the validity of such a demand is beyond question, it is difficult to apply it to labour. Although it may seem that 'black labour' corresponds precisely to a case where 'the organisation of domination', i.e. 'the institutional framework of social labour or the relations of production', is decisive, it remains unclear how and why the aforementioned domination should be reflected in the labour process itself in the case of purely instrumental action. After all, the disadvantage faced by professions predominantly carried out by migrants from regions of poverty (a contemporary continuation of 'colonial labour'), as well as by workers in the sphere of reproductive labour (carers, cleaners, couriers, etc.), does not primarily lie in low wages and a lack of social recognition — in opinion polls, European publics rate nurses significantly more highly than investment bankers or ministers — but at least as much in the fragmentation of work, its constant monitoring and its harsh conditions.", "words": 231, "start": 718.37}, {"type": "paragraph", "text": "In conclusion, we will mention three possible ways in which the concept of labour can be innovated within the context of critical theory. These approaches offer a response to the need to broaden and subdivide the concept of labour:", "words": 39, "start": 812.57}, {"type": "paragraph", "text": "1. In his extensive book on labour (2023), Axel Honneth seeks to debunk the notion that the fragmentation, mind-numbing monotony, and isolation of work tasks — and of workers themselves — are determined by technology and relentless competition. This partly convincing, partly quixotic struggle is waged by taking the conception of labour as instrumental action to its logical extreme, to preserve the society-forming and integrative functions of labour, even after the end of the 'society of Labouring'. These functions are essential; however, without Honneth’s assumption that it is possible to intervene in the division and organisation of labour in defiance of instrumental technological and economic rationality, we would be left with nothing but a theoretically unjustifiable hope for their revitalisation. Concern for the integrating function of labour — the necessity of which, alongside its practical absence in the current situation, Honneth convincingly demonstrates — motivates him to engage in sharp polemics", "words": 147, "start": 825.76}, {"type": "paragraph", "text": "2. with advocates of unleashing the emancipatory potential of work by eliminating the fear of deprivation, unemployment, or gruelling 'bullshit jobs' through an unconditional basic income. Despite his polemical stance, we believe this approach complements the first option.", "words": 38, "start": 889.8}, {"type": "paragraph", "text": "3. Eva von Redecker has outlined a perspective that is symptomatic of current shifts in the conception of labour. She and Honneth share an expanded concept of labour that abolishes the distinction between productive and reproductive labour. This enables her to consider the emancipatory potential of alienated labour not as something projected into the future, as in classical Marxism with its anticipated revolutionary resolution of the contradiction, but to emphasise the legitimate argument of the Marxist-Hegelian tradition that alienated labour is still labour in which human potential is realised. She views the contradictory nature of alienated labour as being realised in partial emancipatory revolts. She does not expect these revolts to bring about an immediate change in social conditions, but rather assumes that participants will learn and become self-aware social individuals who form self-aware, non-alienated associations (or, more precisely, will develop and revitalise this state of being within the revolts).", "words": 150, "start": 906.81}, {"type": "paragraph", "text": "Eva von Redecker’s proposal is incomplete in theory. It is also highly unlikely to be completed. Honneth builds on the assumption that the revitalisation of labour is the key to societal integration. However, he has himself completely undermined this assumption through his conscientious description of the current situation. The contradiction in his position does not stem from theoretical inconsistency, but from a desperate need to preserve hope. This explains his reluctance to accept the situation of work, in which a person is not at home and is devastated, as 'alienated labour'. Nevertheless, contrary to his intention, his work, much like Eva von Redecker's, highlights the need to reconsider and redefine the concept of alienated labour in contemporary critical theory.", "words": 119, "start": 971.55}];
-const audio=document.getElementById('audio'), paper=document.getElementById('paper'), clock=document.getElementById('clock');
-const STORAGE_KEY='academic-reader-sync-v2';
-const JUMP_PREROLL=1.25;
-const saved=JSON.parse(localStorage.getItem(STORAGE_KEY)||'null');
-const segments=baseSegments.map((s,i)=>({...s,start:(saved&&saved[i]!=null)?saved[i]:s.start}));
-let follow=true, active=-1, editing=false;
-function fmt(t){if(!isFinite(t))return '00:00';const m=Math.floor(t/60),s=Math.floor(t%60);return String(m).padStart(2,'0')+':'+String(s).padStart(2,'0')}
-segments.forEach((s,i)=>{const el=document.createElement(s.type==='heading'?'div':'p');el.className='seg '+s.type;el.dataset.i=i;if(s.type==='heading'&&/^[IVX]+\.$/.test(s.text))el.dataset.level='roman';el.innerHTML=`<span class="stamp">${fmt(s.start)}</span>${s.text}`;el.onclick=()=>{if(editing){segments[i].start=audio.currentTime;save();renderStamps();setActive(i,true)}else{audio.currentTime=Math.max(0,segments[i].start-JUMP_PREROLL);audio.play()}};paper.appendChild(el)});
-function save(){localStorage.setItem(STORAGE_KEY,JSON.stringify(segments.map(s=>s.start)))}
-function renderStamps(){document.querySelectorAll('.seg').forEach((e,i)=>e.querySelector('.stamp').textContent=fmt(segments[i].start))}
-function setActive(i,force=false){if(i===active&&!force)return;if(active>=0)paper.children[active].classList.remove('active');active=i;if(i>=0){const el=paper.children[i];el.classList.add('active');if(follow&&!editing)el.scrollIntoView({behavior:'smooth',block:'center'})}}
-function currentIndex(t){let lo=0,hi=segments.length-1,ans=0;while(lo<=hi){const mid=(lo+hi)>>1;if(segments[mid].start<=t){ans=mid;lo=mid+1}else hi=mid-1}return ans}
-audio.addEventListener('timeupdate',()=>{clock.textContent=`${fmt(audio.currentTime)} / ${fmt(audio.duration)}`;setActive(currentIndex(audio.currentTime))});audio.addEventListener('loadedmetadata',()=>clock.textContent=`${fmt(audio.currentTime)} / ${fmt(audio.duration)}`);
-document.getElementById('back').onclick=()=>audio.currentTime=Math.max(0,audio.currentTime-10);document.getElementById('forward').onclick=()=>audio.currentTime=Math.min(audio.duration||1e9,audio.currentTime+10);
-const rates=[1,1.15,1.25,1.4,.85];let ri=0;document.getElementById('rate').onclick=e=>{ri=(ri+1)%rates.length;audio.playbackRate=rates[ri];e.target.textContent=rates[ri]+'×'};
-document.getElementById('follow').onclick=e=>{follow=!follow;e.target.textContent='Follow: '+(follow?'on':'off')};
-document.getElementById('edit').onclick=e=>{editing=!editing;document.body.classList.toggle('edit',editing);document.getElementById('reset').hidden=!editing;e.target.textContent=editing?'Finish sync':'Adjust sync';document.getElementById('hint').textContent=editing?'Sync mode: play audio, then click a paragraph exactly when it begins. Its timestamp is saved in this browser.':'Click any paragraph to jump 1.25 seconds before it begins. The current paragraph is highlighted automatically.'};
-document.getElementById('reset').onclick=()=>{localStorage.removeItem(STORAGE_KEY);location.reload()};
+const BLOCKS = [{"id": 0, "text": "Good afternoon, esteemed colleagues.", "heading": false, "time": 2.98}, {"id": 1, "text": "In my paper, I intend to present three competing critical-theory concepts of labour and to reconstruct the relationship between them as it has developed over time.", "heading": false, "time": 5.2}, {"id": 2, "text": "The first is the early Hegelian-Marxist conception of labour as alienated labour, culminating in capitalism, as developed within the Frankfurt School by Marcuse, Horkheimer, and Fromm.", "heading": false, "time": 15.01}, {"id": 3, "text": "The second is labour as instrumental action, as formulated by Habermas.", "heading": false, "time": 25.95}, {"id": 4, "text": "Finally, I will consider attempts to integrate the end of the society of labour with the relationship between productive and reproductive labour, using Axel Honneth and Eva von Redecker as examples.", "heading": false, "time": 31.13}, {"id": 5, "text": "The first two concepts have matured to the point of crisis, whereas the third has not yet been fully articulated.", "heading": false, "time": 43.0}, {"id": 6, "text": "I.", "heading": true, "time": 50.62}, {"id": 7, "text": "We create our “human” world because we satisfy our needs through labour. By using tools and aiming to achieve a specific result, we transform a natural object into something that satisfies our needs. This enables us to take a stance towards ourselves. In other words, we can create and realise ourselves and our world freely and universally.", "heading": false, "time": 55.64}, {"id": 8, "text": "The diversity and refinement of human needs result in their socialisation through the division of labour and exchange. Without the objectification of the world and of essential human powers, culture, reciprocity in the form of recognition of others, as in Hegel, and beauty, as in Marx, would not exist. However, the division of labour and the exchange of its products also lead to the alienation of these products and to the establishment of property. The objectification and externalisation of human powers and lives result in their fixation in things — for example, in the transformation of “human beings” into “human resources” — as well as in reification and alienation. The result is a world that is not a world of people, but a world of capital.", "heading": false, "time": 74.43}, {"id": 9, "text": "In the world of capital, as Max Horkheimer argued, hunger alone is not a sufficient reason to produce goods that would satisfy it. For that to happen, there must be demand backed by purchasing power. Producing goods for unemployed masses who are clearly unable to pay for them would violate the economic and religious law without which order could not be maintained: “No bread without work.”", "heading": false, "time": 127.64}, {"id": 10, "text": "One must work. The fact that technological development, driven by capitalist competition, has made most people’s labour superfluous from a market perspective does not change this. Without the labour of others, and without the power to dispose of it, it would be impossible to maintain the order of exploitation and domination.", "heading": false, "time": 155.45}, {"id": 11, "text": "Perhaps this is the furthest point to which the Marxist, Young Hegelian conception of alienated labour under capitalism can be taken: superfluous labour carried out solely as a condition for the exploitation and domination of people.", "heading": false, "time": 172.69}, {"id": 12, "text": "In the 1940s, Max Horkheimer considered totalitarian regimes the most effective way to maintain exploitation. They replaced the market’s regulatory function with bureaucracy and discipline, creating employment opportunities that addressed urgent social needs, such as Hitler’s motorways and the Soviet electrification programme. However, they never applied such opportunities to the production of consumer goods, thereby perpetuating scarcity, or “hunger”.", "heading": false, "time": 187.37}, {"id": 13, "text": "Nevertheless, the totalitarian ideologies of “work for the fatherland” under fascism and “work for world socialism” under communism, which justify even the most dehumanising and meaningless labour, are now hopelessly outdated. Contemporary societies offer a far more effective solution to the contradiction between redundancy and the need to enforce labour: the massive growth of “bullshit jobs”, combined with every employee’s internalised anxiety — not about whether their work will be replaced by advanced technology or AI, but when.", "heading": false, "time": 216.19}, {"id": 14, "text": "Since the early days of critical theory in the 1930s, the concept of alienated labour has been a highly useful heuristic hypothesis, enabling subtle and compelling analyses of the pathologies of contemporary society.", "heading": false, "time": 246.26}, {"id": 15, "text": "At the same time, however, the Young Hegelian conception of labour was increasingly called into question. Due to space limitations, I will mention only two of the many difficulties involved, which, I believe, contributed most strongly to this turning point.", "heading": false, "time": 262.29}, {"id": 16, "text": "1. Questioning the emancipatory aim of criticism", "heading": true, "time": 275.74}, {"id": 17, "text": "For Marx, the contradictions of alienated labour were made bearable by the expectation of an imminent revolution led by a clear revolutionary subject: the proletariat. However, in the 1930s, both Horkheimer and Marcuse interpreted the German Revolution of 1918 as the moment when the proletariat “lost the ability to change the world”. Following the squandering of the proletarian revolution — or revolutions — capitalist society appropriated its own historical negation.", "heading": false, "time": 284.32}, {"id": 18, "text": "This resulted in a “period of new barbarism”, inserted between the full development of capitalist contradictions and their active revolutionary recognition — a period with no end in sight. Without the expected revolutionary solution, the concept of alienated labour can only lead to hopelessness.", "heading": false, "time": 310.2}, {"id": 19, "text": "Nevertheless, critique continues to outline the emancipatory aim of overcoming the gap between “what people and things can be and what they actually are”. However, this gap will only close if critique finds a new social addressee who will act upon it.", "heading": false, "time": 327.05}, {"id": 20, "text": "2. The problem with reformist politics", "heading": true, "time": 343.49}, {"id": 21, "text": "In 1940, Horkheimer outlined how trade unions and parties representing working-class interests transformed into corporations that integrate those interests into the existing capitalist system. This could foster a drift towards authoritarianism.", "heading": false, "time": 353.03}, {"id": 22, "text": "Even as late as 1977, Marcuse still echoed the stance once shared by the Frankfurt School: “Reformist parties ensure the stabilisation of the existing system” — with its potential to descend into fascism — even though this “does not alter the fact that bourgeois democracies are infinitely better than fascism”.", "heading": false, "time": 359.63}, {"id": 23, "text": "It seems that confidence in the ability of reformist politics, particularly an alienated party system and the institutional representation of labour, to resolve the contradictions of alienated labour cannot be effectively built on the foundations of Young Hegelian Marxism.", "heading": false, "time": 379.54}, {"id": 24, "text": "At most, the only remaining hope lies in revolts that periodically flare up, fuelled not by political protest — which is normalised in late capitalism — but by “existential protest”.", "heading": false, "time": 397.73}, {"id": 25, "text": "II.", "heading": true, "time": 409.58}, {"id": 26, "text": "Since the late 1960s, Jürgen Habermas has been redefining the concept of labour. He emphasised its instrumental nature, whereby the worker uses tools, skills, and techniques to produce a desired outcome with no resistance.", "heading": false, "time": 414.78}, {"id": 27, "text": "Habermas then shifted the focus to two further constituents of Hegel’s “real spirit”: speech, understood as symbolic representation, and the family, understood as interaction.", "heading": false, "time": 423.48}, {"id": 28, "text": "The distinction between labour and communicative action is indeed stark. For example, equal participation in citizenship is still threatened by exclusion resulting from labour being fragmented into monotonous, mind-numbing tasks. However, if the “experience of a capitalistically instrumentalised working activity” motivates a “justified desire for autonomy in the workplace”, then transforming this desire into a demand for normative regulation in the interests of civic participation does “follow the logic of practical discourse”, that is, communicative action, rather than labour itself.", "heading": false, "time": 434.55}, {"id": 29, "text": "This shift enabled Habermas to view industrial citizenship as a historical achievement.", "heading": false, "time": 471.26}, {"id": 30, "text": "Later, in the 1980s, he interpreted the crisis of the welfare state as the manifestation of an inherent structural contradiction in the temporary compromise between labour and capital. He regarded the crisis itself as a political problem to be solved politically.", "heading": false, "time": 476.59}, {"id": 31, "text": "This fostered his openness towards the theses on the “end of the labouring society” put forward by Offe and Gorz, namely that labour is ceasing to be the focal point of society, losing its emancipatory potential and its status as the defining source of civic dignity and self-realisation. Habermas calls this the “exhaustion of the utopia of the labouring society”.", "heading": false, "time": 493.87}, {"id": 32, "text": "There is not enough space here to summarise the major objections raised against Habermas’s redefinition of labour. These objections are often highly thought-provoking; one might think, for example, of the arguments put forward by Agnes Heller and Anthony Giddens.", "heading": false, "time": 518.91}, {"id": 33, "text": "Our focus will be on the problem of abstract labour, and indeed on the only form of labour that Habermas considers.", "heading": false, "time": 533.46}, {"id": 34, "text": "From the 1970s onwards, the dichotomy between “socially abstract labour” — that is, labour whose socialisation takes place through its market realisation — and “concrete labour” — labour that does not enter into market competition and is therefore confined to the needs of the local, lived microsphere of the family, neighbourhood, estate, and so on — began to be overshadowed by another distinction.", "heading": false, "time": 540.8}, {"id": 35, "text": "This was the distinction between “productive labour” — labour that produces marketable goods — and “reproductive labour” — the care involved in reproducing the working individual’s labour power and the broader conditions for the reproduction of the labour force, or, in contemporary terms, the reproduction of life, and not only human life.", "heading": false, "time": 565.86}, {"id": 36, "text": "According to Habermas, the emancipatory framework of critical theory calls for the constant critique of public discourses and their transformation towards greater openness. This enables the expansion of real citizenship and gives marginalised groups — such as women, black people, and colonised peoples — the opportunity to confidently weave their experiences into the universal rather than dissolve them into it.", "heading": false, "time": 586.93}, {"id": 37, "text": "While the validity of this demand is beyond question, applying it to labour is difficult.", "heading": false, "time": 613.09}, {"id": 38, "text": "Although “black labour” may seem to correspond precisely to a case in which “the organisation of domination”, that is, “the institutional framework of social labour or the relations of production”, is decisive, it remains unclear how and why this domination should be reflected in the labour process itself in cases of purely instrumental action.", "heading": false, "time": 618.84}, {"id": 39, "text": "After all, the disadvantages faced by professions predominantly carried out by migrants from poor regions — a contemporary continuation of “colonial labour” — as well as by workers engaged in reproductive labour, such as carers, cleaners, and couriers, do not primarily lie in low wages and a lack of social recognition.", "heading": false, "time": 639.95}, {"id": 40, "text": "Indeed, opinion polls often show that nurses are rated significantly more highly than investment bankers or ministers. The problem also lies in the fragmentation of work, its constant monitoring, and its harsh conditions.", "heading": false, "time": 660.04}, {"id": 41, "text": "III.", "heading": true, "time": 674.233}, {"id": 42, "text": "In conclusion, I will outline three possible ways to innovate the concept of labour in critical theory. These approaches respond to the need to broaden and differentiate the concept of labour.", "heading": false, "time": 675.103}, {"id": 43, "text": "(a) In his extensive 2023 book on labour, Axel Honneth challenges the idea that the fragmentation, mind-numbing monotony, and isolation of work tasks and of workers themselves are solely the result of technology and relentless competition.", "heading": false, "time": 686.856}, {"id": 44, "text": "His partly convincing, partly quixotic struggle aims to preserve the society-forming and integrative functions of labour, even after the end of the “society of labour”. These functions are essential.", "heading": false, "time": 701.85}, {"id": 45, "text": "However, without Honneth’s assumption that it is possible to intervene in the division and organisation of labour in defiance of instrumental technological and economic rationality, we would be left with nothing but a theoretically unjustifiable hope for their revitalisation.", "heading": false, "time": 714.883}, {"id": 46, "text": "Concern for the integrating function of labour — the necessity of which, and the practical absence of which in the current situation, Honneth convincingly demonstrates — motivates him to engage in sharp polemics with advocates of expanding the emancipatory potential of work by eliminating the fear of deprivation, unemployment, and exhausting “meaningless jobs” through an unconditional basic income.", "heading": false, "time": 732.382}, {"id": 47, "text": "Despite his polemical stance, I believe that this approach complements Honneth’s vision.", "heading": false, "time": 753.357}, {"id": 48, "text": "(c) Eva von Redecker considers the emancipatory potential of alienated labour not as something projected into the future, as in classical Marxism, but with an emphasis on the fact that even alienated labour remains labour in which human potential is realised.", "heading": false, "time": 759.103}, {"id": 49, "text": "She sees the contradictory nature of alienated labour as realised in partial emancipatory uprisings. She does not expect these rebellions to immediately change social conditions. Instead, she assumes that participants will learn from the experience and become self-aware social individuals who form self-aware, non-alienated associations — or, more precisely, that their self-awareness and solidarity will develop and be revitalised within the context of these rebellions.", "heading": false, "time": 778.477}, {"id": 50, "text": "In theoretical terms, Eva von Redecker’s proposal remains incomplete.", "heading": false, "time": 808.2}, {"id": 51, "text": "Honneth builds on the assumption that revitalising labour is key to societal integration. However, he undermines this assumption himself through his conscientious description of the current situation.", "heading": false, "time": 813.031}, {"id": 52, "text": "The contradiction in his position does not stem from theoretical inconsistency, but from a desperate need to preserve hope.", "heading": false, "time": 825.429}, {"id": 53, "text": "This explains his reluctance to describe a situation of labour in which a person is not at home and is devastated as “alienated labour”.", "heading": false, "time": 833.424}, {"id": 54, "text": "Nevertheless, contrary to his intention, his work, much like Eva von Redecker’s, highlights the need to reconsider and redefine the concept of alienated labour in contemporary critical theory.", "heading": false, "time": 842.115}];
+const audio = document.getElementById('audio');
+const root = document.documentElement;
+const textEl = document.getElementById('text');
+const STORAGE = 'theory-of-work-sync-v5';
+const SEEK_LEAD = 1.0;
+let adjustments = JSON.parse(localStorage.getItem(STORAGE) || '{}');
+let currentActive = null;
+let adjustMode = false;
+
+function fmt(s) {
+  s = Math.max(0, Number(s) || 0);
+  const m = Math.floor(s/60), sec = Math.floor(s%60);
+  return String(m).padStart(2,'0') + ':' + String(sec).padStart(2,'0');
+}
+
+function timeFor(b) {
+  if (b.time == null) return null;
+  return b.time + (adjustments[b.id] || 0);
+}
+
+function render() {
+  textEl.innerHTML = '';
+  for (const b of BLOCKS) {
+    const el = document.createElement(b.heading ? 'div' : 'p');
+    el.dataset.id = b.id;
+    if (b.heading) {
+      el.className = /^I{1,3}\.$/.test(b.text) ? 'section' : 'subheading';
+      el.textContent = b.text;
+    } else {
+      el.className = 'block seekable';
+      el.textContent = b.text;
+      const stamp = document.createElement('span');
+      stamp.className = 'time';
+      stamp.textContent = fmt(timeFor(b));
+      el.appendChild(stamp);
+
+      const bar = document.createElement('span');
+      bar.className = 'adjust-toolbar';
+      bar.innerHTML = `
+        <button class="small minus">−0.5 s</button>
+        <button class="small set">Set to current</button>
+        <button class="small plus">+0.5 s</button>
+        <button class="small reset">Reset</button>`;
+      el.appendChild(bar);
+
+      el.addEventListener('click', (e) => {
+        if (e.target.closest('button')) return;
+        const t = timeFor(b);
+        if (t != null) {
+          audio.currentTime = Math.max(0, t - SEEK_LEAD);
+          audio.play();
+        }
+      });
+
+      bar.querySelector('.minus').onclick = () => nudge(b, -0.5);
+      bar.querySelector('.plus').onclick = () => nudge(b, 0.5);
+      bar.querySelector('.set').onclick = () => {
+        adjustments[b.id] = audio.currentTime - b.time;
+        saveAndRender();
+      };
+      bar.querySelector('.reset').onclick = () => {
+        delete adjustments[b.id];
+        saveAndRender();
+      };
+    }
+    textEl.appendChild(el);
+  }
+}
+
+function nudge(b, delta) {
+  adjustments[b.id] = (adjustments[b.id] || 0) + delta;
+  saveAndRender();
+}
+function saveAndRender() {
+  localStorage.setItem(STORAGE, JSON.stringify(adjustments));
+  render();
+  updateActive();
+}
+
+function contentBlocks() {
+  return BLOCKS.filter(b => !b.heading && b.time != null);
+}
+function updateActive() {
+  const t = audio.currentTime;
+  const candidates = contentBlocks();
+  let active = candidates[0];
+  for (const b of candidates) {
+    if (timeFor(b) <= t + 0.08) active = b;
+    else break;
+  }
+  if (!active) return;
+  if (currentActive !== active.id) {
+    document.querySelectorAll('.block.active').forEach(e => e.classList.remove('active'));
+    const el = document.querySelector(`[data-id="${active.id}"]`);
+    if (el) {
+      el.classList.add('active');
+      if (!adjustMode && !document.hidden) {
+        const r = el.getBoundingClientRect();
+        if (r.top < 130 || r.bottom > window.innerHeight - 70) {
+          el.scrollIntoView({behavior:'smooth', block:'center'});
+        }
+      }
+    }
+    currentActive = active.id;
+  }
+  const dur = Number.isFinite(audio.duration) ? audio.duration : 858.2;
+  document.getElementById('clock').textContent = `${fmt(t)} / ${fmt(dur)}`;
+}
+
+audio.addEventListener('timeupdate', updateActive);
+audio.addEventListener('loadedmetadata', updateActive);
+document.getElementById('back').onclick = () => audio.currentTime = Math.max(0, audio.currentTime - 10);
+document.getElementById('forward').onclick = () => audio.currentTime = Math.min(audio.duration || Infinity, audio.currentTime + 10);
+document.getElementById('speed').onchange = e => audio.playbackRate = Number(e.target.value);
+document.getElementById('adjustBtn').onclick = e => {
+  adjustMode = !adjustMode;
+  document.body.classList.toggle('adjust', adjustMode);
+  e.target.textContent = adjustMode ? 'Finish sync' : 'Adjust sync';
+};
+
+render();
 </script>
-</body></html>
+</body>
+</html>
