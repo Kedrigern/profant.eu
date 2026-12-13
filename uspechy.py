@@ -4,8 +4,8 @@
 # dependencies = [
 #     "pandas",
 #     "requests",
-#     "yaml",
-#     "redminelib"
+#     "pyyaml",
+#     "python-redmine"
 # ]
 # ///
 
