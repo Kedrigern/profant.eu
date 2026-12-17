@@ -160,6 +160,75 @@ blockquote {
     }
 }
 
+/* --- Footnotes (Zola bottom_footnotes) --- */
+.footnote-reference {
+    font-size: 0.7em;
+    line-height: 0;
+
+    a {
+        text-decoration: none;
+        font-weight: 600;
+        padding: 0 0.1em;
+    }
+}
+
+.content-body .footnotes {
+    margin-top: 3rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--bs-border-color);
+    font-size: 0.875rem;
+    color: var(--bs-secondary-color);
+
+    &::before {
+        content: "Poznámky a zdroje";
+        display: block;
+        margin-bottom: 0.75rem;
+        font-size: 0.75rem;
+        font-weight: 700;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+    }
+
+    ol {
+        padding-left: 1.75rem;
+        margin-bottom: 0;
+    }
+
+    li {
+        padding: 0.25rem 0.5rem;
+        margin-left: -0.5rem;
+        border-radius: var(--bs-border-radius);
+        overflow-wrap: anywhere;
+        transition: background-color 0.3s ease;
+
+        &::marker {
+            font-weight: 600;
+            color: var(--bs-emphasis-color);
+        }
+
+        // Highlight the note the reader jumped to.
+        &:target {
+            background-color: rgba(var(--bs-primary-rgb), 0.1);
+        }
+    }
+
+    p {
+        margin-bottom: 0;
+    }
+
+    // Back reference to the text (↩).
+    a[href*="#fr-"] {
+        margin-left: 0.25rem;
+        text-decoration: none;
+    }
+}
+
+// Keep the jump target off the very top edge of the viewport.
+.footnote-reference,
+.footnotes li {
+    scroll-margin-top: 1.5rem;
+}
+
 /* --- Mastodon Feed --- */
 .mastodon-content p {
     margin-bottom: 0.5rem;

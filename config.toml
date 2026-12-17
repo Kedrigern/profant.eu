@@ -28,6 +28,7 @@ matomo_site_id = "7"
 
 [markdown]
 insert_anchor_links = "right"
+bottom_footnotes = true
 
 [markdown.highlighting]
 style = "inline"
