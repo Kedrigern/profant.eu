@@ -100,8 +100,8 @@ Nakupovat unikátní software není jako nakupovat kancelářské židle, kde st
 
 Běžný úředník na to často nemá kapacitu. Proto jsme prosadili metodiku **horizontální spolupráce**. To umožňuje, aby ministerstvo legálně využilo expertní týmy jiné státní instituce (např. DIA) a nemuselo vše soutěžit externě s rizikem závislosti na dodavateli.
 
-* [Nová metodika moderní zakázky](http://bit.ly/mmr-vz-moderni)
-* [Umožnění horizontální spolupráce](http://bit.ly/mmr-vz-horizontala-vertikala)
+* Nová metodika moderní zakázky: [oficiální verze](https://portal-vz.cz/wp-content/uploads/2017/09/NSVZ_JAK-PRIPRAVIT-MODERNI-VYBEROVE-RIZENI_online-1.pdf), [archivní kopie](/assets/pdf/nsvz-jak-pripravit-moderni-vyberove-rizeni.pdf)
+* Umožnění horizontální spolupráce: [oficiální verze](https://portal-vz.cz/wp-content/uploads/2017/08/MMRMetodika-horizont%C3%A1ln%C3%AD-a-vertik%C3%A1ln%C3%AD-spolupr%C3%A1ce-fin.pdf), [archivní kopie](/assets/pdf/mmr-metodika-horizontalni-a-vertikalni-spoluprace.pdf)
 * Pro kontext: [Jak to funguje v Rakousku](https://www.profant.eu/2020/verejne-zakazky-rakousko.html) 
 
 ## 5. Co je třeba do budoucna?

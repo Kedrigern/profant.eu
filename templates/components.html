@@ -4,7 +4,7 @@
         <i class="fa fa-info-circle me-1"></i> Info
     </div>
     <div class="note-content small">
-        {{ body | markdown | safe }}
+        {{ body | markdown | trim | safe }}
     </div>
 </aside>
 {% endcomponent note %}
