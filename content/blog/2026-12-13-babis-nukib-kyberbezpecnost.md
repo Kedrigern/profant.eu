@@ -92,6 +92,10 @@ Nejde o selhání jednoho úřadu, ale o dlouhodobý problém řízení napří�
 
 Pro srovnání stojí za přečtení popis útoku na ČVUT.[^5] Útočník tam podle univerzity nejspíš využil AI agenty. ČVUT ale od nástupu nového rektora dělá systémové změny: v březnu zřídilo funkci ředitele informační bezpečnosti a od dubna má osmičlenný bezpečnostní tým s vlastním dohledovým centrem (SOC). Útok odhalil právě tento tým, když prověřoval infrastrukturu. I tam útok vedl k odstavení služeb, a to na deset dní. Celkově ho ale univerzita zjevně zvládla, a co je extrémně zajímavé, vlastními silami. Univerzita je přitom z principu otevřená instituce, zatímco zabezpečení ministerstva vnitra by mělo být vyšší a profesionálnější.
 
+## Aktualizace 22. 12. 2026
+
+Vláda Andreje Babiše dne 21. 12. odvolala ředitele NUKIB Lukaše Kintra.[^9] 
+
 [^1]: Jde o zranitelnosti (CVE), ne o útoky. Do poloviny listopadu 2026 jich bylo zveřejněno přes 100 000, za celý rok 2025 asi 48 000. Zneužití je z letošních zatím známo jen asi u 1,4 % ([data VulnCheck podle The Register](https://www.theregister.com/security/2026/11/13/this-years-bug-count-just-passed-100k/5309882)). Incidenty jsou jiná řada: NÚKIB jich za 3. čtvrtletí 2026 evidoval 65, téměř o polovinu víc než ve 2. čtvrtletí ([čtvrtletní přehled NÚKIB](https://nukib.gov.cz/cs/infoservis/aktuality/2484-vydali-jsme-ctvrtletni-prehled-hrozeb-nukib-q3-2026/)). Za celý rok 2025 to bylo 203 po 268 v roce 2024.
 
 [^2]: Vládní návrh zákona, který NÚKIB zřídil, schválila vláda 23. 11. 2016 a Sněmovna 12. 4. 2017. Babiš byl ve vládě jako první místopředseda a ministr financí do 24. 5. 2017. Úřad vznikl 1. 8. 2017, premiérem se Babiš stal 6. 12. 2017. Zdroje: [jednání vlády 23. 11. 2016](https://vlada.gov.cz/cz/media-centrum/tiskove-zpravy/vysledky-jednani-vlady-23--listopadu-2016-151050/) a [sněmovní tisk 984](https://www.psp.cz/sqw/historie.sqw?o=7&t=984).
@@ -107,3 +111,5 @@ Pro srovnání stojí za přečtení popis útoku na ČVUT.[^5] Útočník tam p
 [^7]: ČT24: [Zavádějící a nepřesné, reagoval šéf NÚKIBu na Babišovy výroky o úřadu](https://ct24.ceskatelevize.cz/clanek/domaci/zavadejici-a-nepresne-reagoval-sef-nukib-na-babisovy-vyroky-o-uradu-380458).
 
 [^8]: Průměrná hrubá měsíční mzda ICT specialistů byla podle ČSÚ v roce 2024 ve mzdové sféře (soukromý sektor) 96 130 Kč a v platové sféře (stát) 53 981 Kč, tedy o 44 % méně. Nejnovější data za rok 2025 ukazují stejný stav: 102 tisíc proti 58 tisícům korun, o 43 % méně. Zdroje: ČSÚ, [ICT specialisté loni v průměru vydělávali 94 tisíc měsíčně](https://statistikaamy.csu.gov.cz/ict-specialiste-loni-v-prumeru-vydelavali-94-tisic-mesicne) a [ICT odborníci a jejich mzdy](https://csu.gov.cz/ict-odbornici-a-jejich-mzdy).
+
+[^9]: ČT: [Vláda odvolala šéfa NÚKIBu Kintra, schválila pomoc vojáků po kyberútoku](https://ct24.ceskatelevize.cz/clanek/domaci/vlada-odvolala-sefa-nukibu-kintra-pisi-seznam-zpravy-380656)
