@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 405" width="720" height="405" role="img">
+<title>Stejný konec věty, jiný kontext, jiná předpověď</title>
+<style>
+.t{font:22px system-ui,"Open Sans","Segoe UI",Roboto,sans-serif;fill:#212529}
+.m{font-size:18px;fill:#6c757d}.b{font-weight:700}.mid{text-anchor:middle}.end{text-anchor:end}
+.l{stroke:#adb5bd;stroke-width:1.5;fill:none}.g{stroke:#868e96;stroke-width:2.5;fill:none}.a{stroke:#0f766e;stroke-width:3.5;fill:none}
+.n{fill:#fff;stroke:#868e96;stroke-width:2.5}.h{fill:#0f766e;stroke:#0f766e;stroke-width:2.5}
+.box{fill:#e6f2f1;stroke:#0f766e;stroke-width:2}.bar{fill:#ced4da}.barh{fill:#0f766e}.ga{fill:#868e96}.aa{fill:#0f766e}.bg{fill:#fff}
+@media (prefers-color-scheme:dark){.t{fill:#dee2e6}.m{fill:#adb5bd}.l{stroke:#5c636a}.n{fill:#212529;stroke:#adb5bd}.g{stroke:#adb5bd}.ga{fill:#adb5bd}
+.a{stroke:#2dd4bf}.aa,.h,.barh{fill:#2dd4bf}.h{stroke:#2dd4bf}.box{fill:#173532;stroke:#2dd4bf}.bar{fill:#495057}.bg{fill:#212529}}
+</style>
+<defs><marker id="ma" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path class="aa" d="M0 0L10 5L0 10z"/></marker>
+<marker id="mg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="ga" d="M0 0L10 5L0 10z"/></marker></defs>
+<rect class="bg" width="720" height="405"/>
+<text class="t end" x="185" y="44">Ztratil jsem</text>
+<rect class="box" x="197" y="18" width="86" height="38" rx="7"/>
+<text class="t mid b" x="240" y="44">klíče</text>
+<text class="t " x="292" y="44">, a tak jsem zavolal …</text>
+<path class="a" d="M240 58V97H375" marker-end="url(#ma)"/>
+<text class="t m end" x="228" y="103">rozhoduje</text>
+<text class="t end b" x="500" y="103">zámečníka</text>
+<rect class="barh" x="515" y="83" width="128" height="26" rx="3"/>
+<text class="t m" x="652.5" y="103">75 %</text>
+<text class="t end" x="500" y="139">kamaráda</text>
+<rect class="bar" x="515" y="119" width="20" height="26" rx="3"/>
+<text class="t m" x="545.4" y="139">12 %</text>
+<text class="t end" x="500" y="175">domů</text>
+<rect class="bar" x="515" y="155" width="8" height="26" rx="3"/>
+<text class="t m" x="533.5" y="175">5 %</text>
+<text class="t end" x="185" y="249">Do sklepa teče</text>
+<rect class="box" x="197" y="223" width="86" height="38" rx="7"/>
+<text class="t mid b" x="240" y="249">voda</text>
+<text class="t " x="292" y="249">, a tak jsem zavolal …</text>
+<path class="a" d="M240 263V302H375" marker-end="url(#ma)"/>
+<text class="t m end" x="228" y="308">rozhoduje</text>
+<text class="t end b" x="500" y="308">instalatéra</text>
+<rect class="barh" x="515" y="288" width="133" height="26" rx="3"/>
+<text class="t m" x="657.6" y="308">78 %</text>
+<text class="t end" x="500" y="344">souseda</text>
+<rect class="bar" x="515" y="324" width="17" height="26" rx="3"/>
+<text class="t m" x="542.0" y="344">10 %</text>
+<text class="t end" x="500" y="380">hasiče</text>
+<rect class="bar" x="515" y="360" width="10" height="26" rx="3"/>
+<text class="t m" x="535.2" y="380">6 %</text>
+</svg>

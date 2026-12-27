@@ -26,8 +26,8 @@
 {% endif %}
 <figure class="{{ figure_class }}">
     <img src="{{ final_src }}" alt="{{ alt }}" class="{{ img_class }} w-100" />
-    {% if title %}
+    {%- if title %}
     <figcaption class="figure-caption text-center">{{ title }}</figcaption>
-    {% endif %}
+    {%- endif %}
 </figure>
 {% endcomponent img %}

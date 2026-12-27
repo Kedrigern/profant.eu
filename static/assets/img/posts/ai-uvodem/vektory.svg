@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" role="img">
+<title>Vektory slov muž, žena, král a královna</title>
+<style>
+.t{font:22px system-ui,"Open Sans","Segoe UI",Roboto,sans-serif;fill:#212529}
+.m{font-size:18px;fill:#6c757d}.b{font-weight:700}.mid{text-anchor:middle}.end{text-anchor:end}
+.l{stroke:#adb5bd;stroke-width:1.5;fill:none}.g{stroke:#868e96;stroke-width:2.5;fill:none}.a{stroke:#0f766e;stroke-width:3.5;fill:none}
+.n{fill:#fff;stroke:#868e96;stroke-width:2.5}.h{fill:#0f766e;stroke:#0f766e;stroke-width:2.5}
+.box{fill:#e6f2f1;stroke:#0f766e;stroke-width:2}.bar{fill:#ced4da}.barh{fill:#0f766e}.ga{fill:#868e96}.aa{fill:#0f766e}.bg{fill:#fff}
+@media (prefers-color-scheme:dark){.t{fill:#dee2e6}.m{fill:#adb5bd}.l{stroke:#5c636a}.n{fill:#212529;stroke:#adb5bd}.g{stroke:#adb5bd}.ga{fill:#adb5bd}
+.a{stroke:#2dd4bf}.aa,.h,.barh{fill:#2dd4bf}.h{stroke:#2dd4bf}.box{fill:#173532;stroke:#2dd4bf}.bar{fill:#495057}.bg{fill:#212529}}
+</style>
+<defs><marker id="ma" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path class="aa" d="M0 0L10 5L0 10z"/></marker>
+<marker id="mg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="ga" d="M0 0L10 5L0 10z"/></marker></defs>
+<rect class="bg" width="720" height="360"/>
+<line class="g" x1="177.1" y1="282.4" x2="242.9" y2="117.6" marker-end="url(#mg)"/>
+<line class="g" x1="497.1" y1="257.4" x2="562.9" y2="92.6" marker-end="url(#mg)"/>
+<line class="a" x1="188.9" y1="298.5" x2="471.1" y2="276.5" marker-end="url(#ma)"/>
+<line class="a" x1="268.9" y1="98.5" x2="551.1" y2="76.5" marker-end="url(#ma)"/>
+<circle class="n" cx="170" cy="300" r="12"/>
+<circle class="n" cx="490" cy="275" r="12"/>
+<circle class="n" cx="250" cy="100" r="12"/>
+<circle class="h" cx="570" cy="75" r="12"/>
+<text class="t mid" x="170" y="342">muž</text>
+<text class="t mid" x="490" y="317">žena</text>
+<text class="t mid" x="250" y="72">král</text>
+<text class="t mid b" x="570" y="47">královna</text>
+<text class="t m mid" x="410" y="72">stejný posun</text>
+<text class="t m mid" x="330" y="320">stejný posun</text>
+<text class="t m end" x="195" y="205">+ koruna</text>
+<text class="t m" x="545" y="190">+ koruna</text>
+</svg>

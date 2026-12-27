@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 840" width="1600" height="840">
+<title>AI úvodem 1: neuronová síť</title>
+<rect width="1600" height="840" fill="#0f766e"/>
+<line x1="480" y1="210.0" x2="693" y2="160.0" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+<line x1="480" y1="210.0" x2="693" y2="300.0" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+<line x1="480" y1="210.0" x2="693" y2="440.0" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+<line x1="480" y1="210.0" x2="693" y2="580.0" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+<line x1="480" y1="370.0" x2="693" y2="160.0" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+<line x1="480" y1="370.0" x2="693" y2="300.0" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+<line x1="480" y1="370.0" x2="693" y2="440.0" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+<line x1="480" y1="370.0" x2="693" y2="580.0" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+<line x1="480" y1="530.0" x2="693" y2="160.0" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+<line x1="480" y1="530.0" x2="693" y2="300.0" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+<line x1="480" y1="530.0" x2="693" y2="440.0" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+<line x1="480" y1="530.0" x2="693" y2="580.0" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+<line x1="693" y1="160.0" x2="907" y2="210.0" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+<line x1="693" y1="160.0" x2="907" y2="370.0" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+<line x1="693" y1="160.0" x2="907" y2="530.0" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+<line x1="693" y1="300.0" x2="907" y2="210.0" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+<line x1="693" y1="300.0" x2="907" y2="370.0" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+<line x1="693" y1="300.0" x2="907" y2="530.0" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+<line x1="693" y1="440.0" x2="907" y2="210.0" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+<line x1="693" y1="440.0" x2="907" y2="370.0" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+<line x1="693" y1="440.0" x2="907" y2="530.0" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+<line x1="693" y1="580.0" x2="907" y2="210.0" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+<line x1="693" y1="580.0" x2="907" y2="370.0" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+<line x1="693" y1="580.0" x2="907" y2="530.0" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+<line x1="907" y1="210.0" x2="1120" y2="370" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+<line x1="907" y1="370.0" x2="1120" y2="370" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+<line x1="907" y1="530.0" x2="1120" y2="370" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+<line x1="0" y1="370" x2="480" y2="370.0" stroke="#fbbf24" stroke-width="8" stroke-linecap="round"/>
+<line x1="480" y1="370.0" x2="693" y2="300.0" stroke="#fbbf24" stroke-width="8" stroke-linecap="round"/>
+<line x1="693" y1="300.0" x2="907" y2="370.0" stroke="#fbbf24" stroke-width="8" stroke-linecap="round"/>
+<line x1="907" y1="370.0" x2="1120" y2="370" stroke="#fbbf24" stroke-width="8" stroke-linecap="round"/>
+<line x1="1120" y1="370" x2="1600" y2="370" stroke="#fbbf24" stroke-width="8" stroke-linecap="round"/>
+<circle cx="480" cy="210.0" r="32" fill="#0f766e" stroke="#fff" stroke-width="6"/>
+<circle cx="480" cy="370.0" r="32" fill="#fbbf24"/>
+<circle cx="480" cy="530.0" r="32" fill="#0f766e" stroke="#fff" stroke-width="6"/>
+<circle cx="693" cy="160.0" r="32" fill="#0f766e" stroke="#fff" stroke-width="6"/>
+<circle cx="693" cy="300.0" r="32" fill="#fbbf24"/>
+<circle cx="693" cy="440.0" r="32" fill="#0f766e" stroke="#fff" stroke-width="6"/>
+<circle cx="693" cy="580.0" r="32" fill="#0f766e" stroke="#fff" stroke-width="6"/>
+<circle cx="907" cy="210.0" r="32" fill="#0f766e" stroke="#fff" stroke-width="6"/>
+<circle cx="907" cy="370.0" r="32" fill="#fbbf24"/>
+<circle cx="907" cy="530.0" r="32" fill="#0f766e" stroke="#fff" stroke-width="6"/>
+<circle cx="1120" cy="370" r="32" fill="#fbbf24"/>
+<!-- jednotící prvek série: žlutá linka ve výšce 370 od kraje ke kraji, číslo dílu a název -->
+<circle cx="622" cy="737" r="38" fill="#fbbf24"/>
+<text x="622" y="754" text-anchor="middle" font-family="Open Sans, sans-serif" font-weight="700" font-size="48" fill="#0f766e">1</text>
+<text x="684" y="757" font-family="Open Sans, sans-serif" font-weight="600" font-size="58" fill="#fff">AI úvodem</text>
+</svg>
