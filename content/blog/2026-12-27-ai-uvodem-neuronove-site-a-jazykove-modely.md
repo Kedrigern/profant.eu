@@ -126,7 +126,7 @@ Modely nerozumí všem tématům a úlohám stejně. Záleží na tom, na čem s
 Tento článek je základ. Navážou další díly:
 
 - **[Praktický průvodce](@/blog/2026-12-28-ai-prakticky-co-umi-a-jak-zadavat-ukoly.md).** Co AI dnes umí, jak úlohy zadávat (s ukázkami promptů a skilly) a jak se orientovat v nabídce modelů.
-- **AI, která pracuje sama.** Agenti, časové spouštění, napojení na další služby a AI schovaná v nástrojích, které už používáš.
+- **[AI samostatně](@/blog/2026-12-28-ai-samostatne-prehled-moznosti.md).** Agenti, časové spouštění, napojení na další služby a AI schovaná v nástrojích, které už používáš.
 - **Rizika a bezpečnost.** Soukromí, prompt injection, backdoory, zkreslení, cenzura a halucinace, a jak se jim v praxi bránit.
 - **Alternativy k velké trojce.** Open-weight modely včetně potřebného hardwaru a evropské modely. Tahle oblast se mění nejrychleji, proto bude mít uvedené datum platnosti.
 

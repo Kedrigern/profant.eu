@@ -64,10 +64,10 @@ I nejlepší model selže, když úloha nemá čtyři základní předpoklady. J
 
 1. **Jasné zadání.** Model nečte myšlenky, pracuje s tím, co mu řekneme. Jak zadání popsat, ukazují zásady níže.
 2. **Dostatek kontextu.** Model nezná tvou firmu, projekt ani dokumenty, pokud mu je nedodáme. Dnešní modely unesou stovky stran textu najednou (kontextové okno), u hlavních modelů často kolem milionu tokenů (kousků textu, viz níže). K aktuálním faktům je potřeba vyhledávání na webu, jinak model čerpá jen z toho, co se naučil při tréninku.
-3. **Přístup k datům.** Na jednorázové úkoly stačí podklady do chatu vložit. AI jde také napojit na e-mail, kalendář nebo firemní systémy, tomu se ale věnuje až příští díl.
+3. **Přístup k datům.** Na jednorázové úkoly stačí podklady do chatu vložit. AI jde také napojit na e-mail, kalendář nebo firemní systémy, tomu se ale věnuje až [příští díl](@/blog/2026-12-28-ai-samostatne-prehled-moznosti.md).
 4. **Možnost ověření.** Výsledek musí jít zkontrolovat, člověkem, testem nebo porovnáním se zdrojem. Model se může mýlit a znít přitom jistě (říká se tomu halucinace). Čím dražší je chyba, tím důležitější je kontrola.
 
-**A co agenti?** V tomto díle mluvíme o chatu, kde úkoly zadáváš ty. AI ale umí i samostatně plnit delší úkoly, spouštět se v určený čas nebo pracovat přímo uvnitř služeb, které už používáš, například jako Copilot v Office. Tomu se věnuje příští díl.
+**A co agenti?** V tomto díle mluvíme o chatu, kde úkoly zadáváš ty. AI ale umí i samostatně plnit delší úkoly, spouštět se v určený čas nebo pracovat přímo uvnitř služeb, které už používáš, například jako Copilot v Office. Tomu se věnuje [příští díl](@/blog/2026-12-28-ai-samostatne-prehled-moznosti.md).
 
 ## Token jako jednotka spotřeby a ceny
 
@@ -226,4 +226,4 @@ Volbu modelu je nejlepší brát jako zkoušku na vlastních úlohách, ne jako 
 
 **Na závěr: hraj si.** Nejlepší způsob, jak AI poznáš, je používat ji. Zkoušej malé úlohy z běžného dne, po prvním nepovedeném výsledku to nevzdádej, uprav zadání a zeptej se modelu, jak na to. Čím víc si s ní pohraješ, tím líp uvidíš, co zvládá a kde je potřeba dát pozor.
 
-**Co dál.** Třetí díl bude o AI, která pracuje sama: agenti, časové spouštění, napojení na další služby a AI schovaná v nástrojích, které už používáš. Čtvrtý se bude věnovat rizikům a bezpečnosti, pátý alternativám k velké trojce: open-weight a evropským modelům včetně hardwaru.
+**Co dál.** [Třetí díl](@/blog/2026-12-28-ai-samostatne-prehled-moznosti.md) je o AI, která pracuje samostatně: agenti, časové spouštění, napojení na další služby a AI schovaná v nástrojích, které už používáš. Čtvrtý se bude věnovat rizikům a bezpečnosti, pátý alternativám k velké trojce: open-weight a evropským modelům včetně hardwaru.
