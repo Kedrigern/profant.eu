@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 310" width="720" height="310" role="img">
+<title>Co obsahuje dobré zadání</title>
+<style>
+.t{font:22px system-ui,"Open Sans","Segoe UI",Roboto,sans-serif;fill:#212529}
+.m{font-size:18px;fill:#6c757d}.b{font-weight:700}.mid{text-anchor:middle}.end{text-anchor:end}
+.l{stroke:#adb5bd;stroke-width:1.5;fill:none}.g{stroke:#868e96;stroke-width:2.5;fill:none}.a{stroke:#0f766e;stroke-width:3.5;fill:none}
+.n{fill:#fff;stroke:#868e96;stroke-width:2.5}.h{fill:#0f766e;stroke:#0f766e;stroke-width:2.5}
+.box{fill:#e6f2f1;stroke:#0f766e;stroke-width:2}.bar{fill:#ced4da}.barh{fill:#0f766e}.ga{fill:#868e96}.aa{fill:#0f766e}.bg{fill:#fff}
+@media (prefers-color-scheme:dark){.t{fill:#dee2e6}.m{fill:#adb5bd}.l{stroke:#5c636a}.n{fill:#212529;stroke:#adb5bd}.g{stroke:#adb5bd}.ga{fill:#adb5bd}
+.a{stroke:#2dd4bf}.aa,.h,.barh{fill:#2dd4bf}.h{stroke:#2dd4bf}.box{fill:#173532;stroke:#2dd4bf}.bar{fill:#495057}.bg{fill:#212529}}
+</style>
+<defs><marker id="ma" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path class="aa" d="M0 0L10 5L0 10z"/></marker>
+<marker id="mg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="ga" d="M0 0L10 5L0 10z"/></marker></defs>
+<rect class="bg" width="720" height="310"/>
+<rect class="box" x="30" y="20" width="140" height="42" rx="8"/>
+<text class="t mid b" x="100" y="48">komu</text>
+<line class="g" x1="175.0" y1="41.0" x2="215.0" y2="41.0" marker-end="url(#mg)"/>
+<text class="t " x="230" y="48">mail petr, tykam</text>
+<rect class="box" x="30" y="76" width="140" height="42" rx="8"/>
+<text class="t mid b" x="100" y="104">co</text>
+<line class="g" x1="175.0" y1="97.0" x2="215.0" y2="97.0" marker-end="url(#mg)"/>
+<text class="t " x="230" y="104">v patek nestihnu zpravu pro klienta</text>
+<rect class="box" x="30" y="132" width="140" height="42" rx="8"/>
+<text class="t mid b" x="100" y="160">do kdy</text>
+<line class="g" x1="175.0" y1="153.0" x2="215.0" y2="153.0" marker-end="url(#mg)"/>
+<text class="t " x="230" y="160">poslu v pondeli do poledne</text>
+<rect class="box" x="30" y="188" width="140" height="42" rx="8"/>
+<text class="t mid b" x="100" y="216">další krok</text>
+<line class="g" x1="175.0" y1="209.0" x2="215.0" y2="209.0" marker-end="url(#mg)"/>
+<text class="t " x="230" y="216">dnes vecer preposlu rozdelanou verzi</text>
+<rect class="box" x="30" y="244" width="140" height="42" rx="8"/>
+<text class="t mid b" x="100" y="272">tón</text>
+<line class="g" x1="175.0" y1="265.0" x2="215.0" y2="265.0" marker-end="url(#mg)"/>
+<text class="t " x="230" y="272">kratce, pratelsky</text>
+</svg>

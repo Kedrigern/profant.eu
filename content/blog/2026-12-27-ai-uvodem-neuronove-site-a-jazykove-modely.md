@@ -83,7 +83,7 @@ Aby s tokeny mohla síť počítat, převede každý z nich na seznam čísel, t
 král − muž + žena ≈ královna
 ```
 
-Od krále odečteme „mužské“, přičteme „ženské“ a dostaneme se k bodu, kde leží královna. Ve dvou rozměrech to lze nakreslit. V moderních modelech má prostor tisíce rozměrů a jednotlivé osy už nemají lidsky čitelný význam. Jako myšlenková hra ale funguje i složitější příklad: *král + dluhy + nedostatek armády ≈ slabý král*. Berte to jako ilustraci, ne jako přesný výpočet.
+Od krále odečteme „mužské“, přičteme „ženské“ a dostaneme se k bodu, kde leží královna. Ve dvou rozměrech to lze nakreslit. V moderních modelech má prostor tisíce rozměrů a jednotlivé osy už nemají lidsky čitelný význam. Jako myšlenková hra ale funguje i složitější příklad: *král + dluhy + nedostatek armády ≈ slabý král*. Ber to jako ilustraci, ne jako přesný výpočet.
 
 {{ <img src="assets/img/posts/ai-uvodem/vektory.svg" alt="Muž, žena, král a královna jako čtyři body v rovině: posun od muže k ženě je stejný jako od krále ke královně" title="Ve dvou rozměrech to nakreslíme, skutečný model jich má tisíce." /> }}
 
@@ -125,7 +125,8 @@ Modely nerozumí všem tématům a úlohám stejně. Záleží na tom, na čem s
 
 Tento článek je základ. Navážou další díly:
 
-- **Praktický průvodce.** Co AI dnes umí, jak úlohy zadávat (s ukázkami promptů a skilly), jak se orientovat v nabídce modelů a co obnáší kontext, nástroje a agenti.
+- **[Praktický průvodce](@/blog/2026-12-28-ai-prakticky-co-umi-a-jak-zadavat-ukoly.md).** Co AI dnes umí, jak úlohy zadávat (s ukázkami promptů a skilly) a jak se orientovat v nabídce modelů.
+- **AI, která pracuje sama.** Agenti, časové spouštění, napojení na další služby a AI schovaná v nástrojích, které už používáš.
 - **Rizika a bezpečnost.** Soukromí, prompt injection, backdoory, zkreslení, cenzura a halucinace, a jak se jim v praxi bránit.
 - **Alternativy k velké trojce.** Open-weight modely včetně potřebného hardwaru a evropské modely. Tahle oblast se mění nejrychleji, proto bude mít uvedené datum platnosti.
 

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 840" width="1600" height="840">
+<title>AI prakticky: titulní ilustrace 2. dílu</title>
+<rect width="1600" height="840" fill="#0f766e"/>
+<line x1="0" y1="370" x2="1600" y2="370" stroke="#fbbf24" stroke-width="8" stroke-linecap="round"/>
+<path d="M520 170H1080a40 40 0 0 1 40 40V530a40 40 0 0 1-40 40H700l-90 80v-80H520a40 40 0 0 1-40-40V210a40 40 0 0 1 40-40z" fill="#0f766e" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+<line x1="560" y1="270" x2="1000" y2="270" stroke="#fff" stroke-opacity=".3" stroke-width="14" stroke-linecap="round"/>
+<line x1="560" y1="370" x2="860" y2="370" stroke="#fbbf24" stroke-width="14" stroke-linecap="round"/>
+<rect x="895" y="335" width="16" height="70" fill="#fbbf24"/>
+<line x1="560" y1="470" x2="760" y2="470" stroke="#fff" stroke-opacity=".3" stroke-width="14" stroke-linecap="round"/>
+<!-- jednotící prvek série: žlutá linka ve výšce 370 od kraje ke kraji, číslo dílu a název -->
+<circle cx="604" cy="737" r="38" fill="#fbbf24"/>
+<text x="604" y="754" text-anchor="middle" font-family="Open Sans, sans-serif" font-weight="700" font-size="48" fill="#0f766e">2</text>
+<text x="666" y="757" font-family="Open Sans, sans-serif" font-weight="600" font-size="58" fill="#fff">AI prakticky</text>
+</svg>
