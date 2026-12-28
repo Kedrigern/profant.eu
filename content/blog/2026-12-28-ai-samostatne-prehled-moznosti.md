@@ -18,8 +18,6 @@ V [minulém díle](@/blog/2026-12-28-ai-prakticky-co-umi-a-jak-zadavat-ukoly.md)
 
 <!-- more -->
 
-*Toto je třetí díl série [AI úvodem](/tags/ai-uvodem/).*
-
 Tento díl je stručný přehled, ne návod. Podrobnosti k tomu, co tě zaujme, najdeš v odkazech.
 
 ## Mapa možností

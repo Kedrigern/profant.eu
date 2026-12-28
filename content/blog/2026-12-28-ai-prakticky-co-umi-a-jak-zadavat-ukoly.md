@@ -18,8 +18,6 @@ První díl, [AI úvodem](@/blog/2026-12-27-ai-uvodem-neuronove-site-a-jazykove-
 
 <!-- more -->
 
-*Toto je druhý díl série [AI úvodem](/tags/ai-uvodem/).*
-
 > **Platnost: 28. prosince 2026.** Tento díl popisuje stav k tomuto datu. Názvy modelů, ceny a nabídka se mění v řádu týdnů až měsíců, takže za půl roku bude část konkrétních údajů zastaralá.
 
 ## Ve zkratce

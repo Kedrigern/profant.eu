@@ -31,9 +31,15 @@
                 </figure>
                 {% endif %}
 
+                {% set serie_nahore = true %}{% set serie_id = "serie-nahore" %}
+                {% include "partials/serie.html" %}
+
                 <section class="mb-5 content-body">
                     {{ page.content | safe }}
                 </section>
+
+                {% set serie_nahore = false %}{% set serie_id = "serie-nadpis" %}
+                {% include "partials/serie.html" %}
 
                 <nav class="d-flex justify-content-between border-top pt-3">
                     <div>

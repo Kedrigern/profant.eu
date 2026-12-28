@@ -1,0 +1,20 @@
+# Seznam dílů série AI úvodem, zobrazuje se pod každým článkem se štítkem "AI úvodem".
+# Díl se stane odkazem sám, jakmile vyjde článek s daným souborem (do té doby "připravujeme").
+nazev: AI úvodem
+stitek: AI úvodem
+dily:
+  - nazev: AI úvodem
+    popis: jak fungují neuronové sítě a jazykové modely
+    soubor: blog/2026-12-27-ai-uvodem-neuronove-site-a-jazykove-modely.md
+  - nazev: AI prakticky
+    popis: co dnes umí a jak jí zadávat úkoly
+    soubor: blog/2026-12-28-ai-prakticky-co-umi-a-jak-zadavat-ukoly.md
+  - nazev: AI samostatně
+    popis: dej jí data a nástroje
+    soubor: blog/2026-12-28-ai-samostatne-prehled-moznosti.md
+  - nazev: AI bezpečně
+    popis: co jí povolíš a čemu uvěříš
+    soubor: blog/2026-12-29-ai-bezpecne.md
+  - nazev: AI nezávisle
+    popis: otevřené a evropské modely, vlastní hardware
+    soubor: ""

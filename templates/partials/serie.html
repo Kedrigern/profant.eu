@@ -1,0 +1,23 @@
+{% set serie = load_data(path="data/serie-ai-uvodem.yaml") %}
+{% if page.taxonomies.tags and serie.stitek in page.taxonomies.tags %}
+{% set term = get_taxonomy_term(kind="tags", term=serie.stitek) %}
+<nav class="serie {% if serie_nahore %}serie-nahore mb-4{% else %}mb-5{% endif %}" aria-labelledby="{{ serie_id }}">
+    <p class="serie-nadpis" id="{{ serie_id }}">Série <a href="{{ term.permalink }}">{{ serie.nazev }}</a></p>
+    <ol>
+        {% for dil in serie.dily %}
+        {% set_global odkaz = "" %}{% set_global perex = "" %}
+        {% for p in term.pages %}
+            {% if p.relative_path == dil.soubor %}{% set_global odkaz = p.permalink %}{% if p.summary %}{% set_global perex = p.summary | striptags | trim %}{% endif %}{% endif %}
+        {% endfor %}
+        {% if dil.soubor == page.relative_path %}
+        <li class="aktualni" aria-current="page"><strong>{{ dil.nazev }}</strong> <span class="stav">právě čteš</span>
+        {% elif odkaz %}
+        <li><a href="{{ odkaz }}"{% if perex %} title="{{ perex }}"{% endif %}>{{ dil.nazev }}</a>
+        {% else %}
+        <li class="chystany"><strong>{{ dil.nazev }}</strong> <span class="stav">připravujeme</span>
+        {% endif %}
+            {% if not serie_nahore %}<span class="popis">{{ dil.popis }}</span>{% endif %}</li>
+        {% endfor %}
+    </ol>
+</nav>
+{% endif %}

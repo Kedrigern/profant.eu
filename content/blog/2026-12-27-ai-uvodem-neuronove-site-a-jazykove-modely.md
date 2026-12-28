@@ -18,8 +18,6 @@ Umělá inteligence (AI) je fenoménem dnešní doby se vším, co k tomu patř�
 
 <!-- more -->
 
-*Toto je první díl série [AI úvodem](/tags/ai-uvodem/).*
-
 ## Ve zkratce
 
 Dnešní AI stojí na neuronových sítích, které se učí z příkladů, a velké jazykové modely jsou sítě, které se na obrovském množství textu naučily jazyk i znalosti o světě. Základem jejich učení je odhadovat, jak text pokračuje v daném kontextu.
