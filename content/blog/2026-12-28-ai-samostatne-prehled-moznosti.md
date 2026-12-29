@@ -9,7 +9,7 @@ taxonomies:
   categories:
   - AI
   tags:
-  - AI úvodem
+  - AI srozumitelně
   - informatika
 title: "AI samostatně: dej jí data a nástroje"
 ---

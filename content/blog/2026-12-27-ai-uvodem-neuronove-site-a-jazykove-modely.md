@@ -9,7 +9,7 @@ taxonomies:
   categories:
   - AI
   tags:
-  - AI úvodem
+  - AI srozumitelně
   - informatika
 title: "AI úvodem: od neuronových sítí k jazykovým modelům"
 ---

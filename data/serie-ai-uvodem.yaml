@@ -1,7 +1,7 @@
-# Seznam dílů série AI úvodem, zobrazuje se pod každým článkem se štítkem "AI úvodem".
+# Seznam dílů série AI srozumitelně, zobrazuje se nad a pod každým článkem s tímto štítkem.
 # Díl se stane odkazem sám, jakmile vyjde článek s daným souborem (do té doby "připravujeme").
-nazev: AI úvodem
-stitek: AI úvodem
+nazev: AI srozumitelně
+stitek: AI srozumitelně
 dily:
   - nazev: AI úvodem
     popis: jak fungují neuronové sítě a jazykové modely

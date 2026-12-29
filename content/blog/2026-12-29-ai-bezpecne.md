@@ -9,7 +9,7 @@ taxonomies:
   categories:
   - AI
   tags:
-  - AI úvodem
+  - AI srozumitelně
   - informatika
   - bezpečnost
   - soukromí

@@ -9,7 +9,7 @@ taxonomies:
   categories:
   - AI
   tags:
-  - AI úvodem
+  - AI srozumitelně
   - informatika
 title: "AI prakticky: co dnes umí a jak jí zadávat úkoly"
 ---
