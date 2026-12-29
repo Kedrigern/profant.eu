@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 840" width="1600" height="840">
+<title>AI bezpečně: titulní ilustrace 4. dílu</title>
+<rect width="1600" height="840" fill="#0f766e"/>
+<line x1="0" y1="370" x2="1600" y2="370" stroke="#fbbf24" stroke-width="8" stroke-linecap="round"/>
+<path d="M800 130L1010 205V370C1010 500 920 580 800 630C680 580 590 500 590 370V205Z" fill="#0f766e" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+<circle cx="800" cy="345" r="46" fill="#fbbf24"/>
+<path d="M780 365L765 470H835L820 365Z" fill="#fbbf24"/>
+<!-- jednotící prvek série: žlutá linka ve výšce 370 od kraje ke kraji, číslo dílu a název -->
+<circle cx="604" cy="737" r="38" fill="#fbbf24"/>
+<text x="604" y="754" text-anchor="middle" font-family="Open Sans, sans-serif" font-weight="700" font-size="48" fill="#0f766e">4</text>
+<text x="666" y="757" font-family="Open Sans, sans-serif" font-weight="600" font-size="58" fill="#fff">AI bezpečně</text>
+</svg>

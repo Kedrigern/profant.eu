@@ -125,7 +125,7 @@ Tento článek je základ. Navážou další díly:
 
 - **[Praktický průvodce](@/blog/2026-12-28-ai-prakticky-co-umi-a-jak-zadavat-ukoly.md).** Co AI dnes umí, jak úlohy zadávat (s ukázkami promptů a skilly) a jak se orientovat v nabídce modelů.
 - **[AI samostatně](@/blog/2026-12-28-ai-samostatne-prehled-moznosti.md).** Agenti, časové spouštění, napojení na další služby a AI schovaná v nástrojích, které už používáš.
-- **Rizika a bezpečnost.** Soukromí, prompt injection, backdoory, zkreslení, cenzura a halucinace, a jak se jim v praxi bránit.
+- **[AI bezpečně](@/blog/2026-12-29-ai-bezpecne.md).** Soukromí, prompt injection, backdoory, zkreslení, cenzura a halucinace, a jak se jim v praxi bránit.
 - **Alternativy k velké trojce.** Open-weight modely včetně potřebného hardwaru a evropské modely. Tahle oblast se mění nejrychleji, proto bude mít uvedené datum platnosti.
 
 [^1]: Počet parametrů je jen hrubý ukazatel schopností. Záleží i na množství a kvalitě trénovacích dat, architektuře a dotrénování. U modelů typu mixture of experts se při zpracování jednoho tokenu použije jen část parametrů („aktivní“), takže celkový počet mnoho neříká o rychlosti a nákladech provozu.

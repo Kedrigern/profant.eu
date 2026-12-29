@@ -212,7 +212,7 @@ Zdroje tabulky (stav k 28. 12. 2026): [přehled modelů Claude](https://platform
 
 **Základní předplatné.** Vychází zhruba na 500 Kč měsíčně: [ChatGPT Plus](https://chatgpt.com/pricing) stojí 499 Kč, [Google AI Pro](https://gemini.google/subscriptions/) 549,99 Kč a [Claude Pro](https://claude.com/pricing) 20 USD. Levnější vstupní varianty jsou ChatGPT Go za 200 Kč a Google AI Plus za 149,99 Kč. Všichni nabízejí i bezplatnou verzi s omezením.
 
-<span id="soukromi"></span>**Soukromí.** Placené základní předplatné samo o sobě nezaručí, že se konverzace nebudou používat k trénování modelů. Do běžných plánů proto nevkládej citlivá data a zkontroluj si nastavení soukromí. Podrobně i s dalšími riziky (zkreslení, backdoory nebo škodlivé pokyny ukryté v textu, který model čte) to rozebere čtvrtý díl.
+<span id="soukromi"></span>**Soukromí.** Placené základní předplatné samo o sobě nezaručí, že se konverzace nebudou používat k trénování modelů. Do běžných plánů proto nevkládej citlivá data a zkontroluj si nastavení soukromí. Podrobně i s dalšími riziky (zkreslení, backdoory nebo škodlivé pokyny ukryté v textu, který model čte) to rozebírá [čtvrtý díl](@/blog/2026-12-29-ai-bezpecne.md).
 
 ## Jak vybrat
 
@@ -224,4 +224,4 @@ Volbu modelu je nejlepší brát jako zkoušku na vlastních úlohách, ne jako 
 
 **Na závěr: hraj si.** Nejlepší způsob, jak AI poznáš, je používat ji. Zkoušej malé úlohy z běžného dne, po prvním nepovedeném výsledku to nevzdádej, uprav zadání a zeptej se modelu, jak na to. Čím víc si s ní pohraješ, tím líp uvidíš, co zvládá a kde je potřeba dát pozor.
 
-**Co dál.** [Třetí díl](@/blog/2026-12-28-ai-samostatne-prehled-moznosti.md) je o AI, která pracuje samostatně: agenti, časové spouštění, napojení na další služby a AI schovaná v nástrojích, které už používáš. Čtvrtý se bude věnovat rizikům a bezpečnosti, pátý alternativám k velké trojce: open-weight a evropským modelům včetně hardwaru.
+**Co dál.** [Třetí díl](@/blog/2026-12-28-ai-samostatne-prehled-moznosti.md) je o AI, která pracuje samostatně: agenti, časové spouštění, napojení na další služby a AI schovaná v nástrojích, které už používáš. [Čtvrtý](@/blog/2026-12-29-ai-bezpecne.md) se věnuje rizikům a bezpečnosti, pátý se bude věnovat alternativám k velké trojce: open-weight a evropským modelům včetně hardwaru.

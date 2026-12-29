@@ -95,8 +95,8 @@ Pro všechny pak platí pár pravidel:
 3. **Poslední krok si nech.** Nevratné věci jako odeslání, mazání a platby má AI připravit a ty potvrdit: napíše koncept odpovědi, naplní nákupní košík. Co běží, když u toho nejsi, ať jen čte a připravuje.
 4. **Občas výsledek zkontroluj.** A s ním i spotřebu.
 
-Pokud AI čte cizí e-maily a weby, může v nich narazit na text, který se tváří jako pokyn pro ni. Čím víc práv má, tím větší škodu takový pokyn nadělá. Říká se tomu prompt injection a podrobně ji rozebere příští díl.
+Pokud AI čte cizí e-maily a weby, může v nich narazit na text, který se tváří jako pokyn pro ni. Čím víc práv má, tím větší škodu takový pokyn nadělá. Říká se tomu prompt injection a podrobně ji rozebírá [příští díl](@/blog/2026-12-29-ai-bezpecne.md#prompt-injection-pokyn-schovany-v-textu).
 
 **Vyber si jeden úkol,** dej k němu podklady do jedné složky a zkus to.
 
-**Co dál.** Čtvrtý díl se bude věnovat rizikům a bezpečnosti, pátý alternativám k velké trojce: otevřeným modelům, které si můžeš spustit sám (open-weight), a evropským modelům včetně hardwaru.
+**Co dál.** [Čtvrtý díl](@/blog/2026-12-29-ai-bezpecne.md) se věnuje rizikům a bezpečnosti, pátý se bude věnovat alternativám k velké trojce: otevřeným modelům, které si můžeš spustit sám (open-weight), a evropským modelům včetně hardwaru.
