@@ -5,7 +5,7 @@ date: 2020-01-05
 extra:
   author: Ondřej Profant
   comments: true
-  img: report009.png
+  img: report009.jpg
   layout: post
 taxonomies:
   categories:

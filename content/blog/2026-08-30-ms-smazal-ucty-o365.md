@@ -3,7 +3,7 @@ date: 2026-08-30
 extra:
   author: Ondřej Profant
   comments: true
-  img: vendor-lock-in.png
+  img: vendor-lock-in.jpg
   layout: post
 taxonomies:
   categories:

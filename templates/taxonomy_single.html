@@ -15,7 +15,13 @@
                 <div class="row g-0">
                     <div class="col-md-4">
                         {% if page.extra.img %}
-                        <img src="{{ get_url(path="assets/img/posts/" ~ page.extra.img) }}" class="img-fluid rounded-start h-100 object-fit-cover" alt="{{ page.title }}">
+                        {# Fotky (JPEG) se do výpisu zmenší. PNG grafika zůstává, zmenšením by většinou narostla. #}
+                        {% if page.extra.img is matching(pat="(?i)[.]jpe?g$") %}
+                        {% set nahled = resize_image(path="static/assets/img/posts/" ~ page.extra.img, width=640, height=2000, op="fit", quality=80) %}
+                        <img src="{{ nahled.url }}" width="{{ nahled.width }}" height="{{ nahled.height }}" class="img-fluid rounded-start h-100 object-fit-cover"{% if loop.index > 2 %} loading="lazy"{% endif %} alt="{{ page.title }}">
+                        {% else %}
+                        <img src="{{ get_url(path="assets/img/posts/" ~ page.extra.img) }}" class="img-fluid rounded-start h-100 object-fit-cover"{% if loop.index > 2 %} loading="lazy"{% endif %} alt="{{ page.title }}">
+                        {% endif %}
                         {% else %}
                         <div class="bg-body-tertiary h-100 d-flex align-items-center justify-content-center text-muted p-4">
                             <i class="fa fa-file-text-o fa-3x"></i>

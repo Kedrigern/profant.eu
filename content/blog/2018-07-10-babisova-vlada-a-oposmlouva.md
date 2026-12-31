@@ -5,7 +5,7 @@ date: 2018-07-10
 extra:
   author: Ondřej Profant
   comments: true
-  img: babisova-vlada.png
+  img: babisova-vlada.jpg
   layout: post
 taxonomies:
   categories:

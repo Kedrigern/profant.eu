@@ -5,7 +5,7 @@ date: 2023-02-25
 extra:
   author: Ondřej Profant
   comments: true
-  img: rules.png
+  img: rules.jpg
   layout: post
 taxonomies:
   categories:

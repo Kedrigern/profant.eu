@@ -5,7 +5,7 @@ date: 2018-11-12
 extra:
   author: Ondřej Profant
   comments: true
-  img: thereisnocloud.png
+  img: thereisnocloud.jpg
   layout: post
 taxonomies:
   categories:

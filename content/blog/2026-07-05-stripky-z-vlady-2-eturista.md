@@ -3,7 +3,7 @@ date: 2026-07-05
 extra:
   author: Ondřej Profant
   comments: true
-  img: eturista-ilustrace.webp
+  img: eturista-ilustrace.jpg
   layout: post
 taxonomies:
   categories:

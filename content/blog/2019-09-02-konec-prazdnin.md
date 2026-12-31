@@ -5,7 +5,7 @@ date: 2019-09-02
 extra:
   author: Ondřej Profant
   comments: true
-  img: ondra-ivan.png
+  img: ondra-ivan.jpg
   layout: post
 taxonomies:
   categories:

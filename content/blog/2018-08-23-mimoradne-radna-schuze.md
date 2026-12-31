@@ -5,7 +5,7 @@ date: 2018-08-23
 extra:
   author: Ondřej Profant
   comments: true
-  img: invaze-1968.png
+  img: invaze-1968.jpg
   layout: post
 taxonomies:
   categories:

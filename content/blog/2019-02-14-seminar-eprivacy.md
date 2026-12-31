@@ -5,7 +5,7 @@ date: 2019-02-14
 extra:
   author: Ondřej Profant
   comments: true
-  img: seminar-eprivacy.png
+  img: seminar-eprivacy.jpg
   layout: video
   video: https://www.youtube.com/embed/p54fDs7KZtc
 taxonomies:

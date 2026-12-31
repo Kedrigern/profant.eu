@@ -1,0 +1,39 @@
+#!/usr/bin/env bash
+# Upozorní na zbytečně velké obrázky mezi soubory připravenými ke commitu. Commit neblokuje.
+# Zapnutí (jednou na každém počítači, háčky Git LFS zůstanou funkční):
+#   ln -s ../../scripts/check-images .git/hooks/pre-commit
+
+max_bytes=300000
+max_width=1920
+
+cd "$(git rev-parse --show-toplevel)" || exit 0
+
+git diff --cached --name-only --diff-filter=ACMR -z -- static content | while IFS= read -r -d '' file; do
+    case "${file,,}" in
+        *.png | *.jpg | *.jpeg | *.webp | *.gif) ;;
+        *) continue ;;
+    esac
+
+    # U souborů v Git LFS je v indexu jen ukazatel, skutečná velikost je na řádku "size".
+    size=$(git cat-file -s ":$file" 2>/dev/null) || continue
+    if [ "$size" -lt 1024 ]; then
+        lfs_size=$(git cat-file -p ":$file" | tr -d '\0' | sed -n 's/^size \([0-9]*\)$/\1/p')
+        size=${lfs_size:-$size}
+    fi
+
+    width=0
+    if command -v magick >/dev/null 2>&1 && [ -f "$file" ]; then
+        width=$(magick identify -ping -format '%w\n' "$file" 2>/dev/null | head -n 1)
+        width=${width:-0}
+    fi
+
+    if [ "$size" -gt "$max_bytes" ] || [ "$width" -gt "$max_width" ]; then
+        info="$((size / 1000)) kB"
+        [ "$width" -gt 0 ] && info="$info, šířka $width px"
+        echo "Pozor, velký obrázek: $file ($info)" >&2
+        echo "  Doporučení: do $((max_bytes / 1000)) kB a $max_width px, fotky jako JPEG, ne PNG. Například:" >&2
+        echo "  magick \"$file\" -resize '1712x>' -strip -quality 82 \"${file%.*}.jpg\"" >&2
+    fi
+done
+
+exit 0

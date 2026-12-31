@@ -5,7 +5,7 @@ date: 2019-05-15
 extra:
   author: Ondřej Profant
   comments: true
-  img: video_digitalizace.png
+  img: video_digitalizace.jpg
   layout: video
   video: https://www.youtube.com/embed/jdRcsJ2RsaY
 taxonomies:

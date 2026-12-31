@@ -5,7 +5,7 @@ date: 2019-05-16
 extra:
   author: Ondřej Profant
   comments: true
-  img: video_egovernment_port_x.png
+  img: video_egovernment_port_x.jpg
   layout: video
   video: https://www.youtube.com/embed/Kcj6mqjTDcU
 taxonomies:

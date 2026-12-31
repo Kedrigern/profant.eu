@@ -5,7 +5,7 @@ date: 2022-02-10
 extra:
   author: Ondřej Profant
   comments: true
-  img: 30-let-internetu.png
+  img: 30-let-internetu.jpg
   layout: post
 taxonomies:
   categories:

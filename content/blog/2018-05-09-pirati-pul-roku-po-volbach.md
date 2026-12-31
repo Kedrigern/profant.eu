@@ -5,7 +5,7 @@ date: 2018-05-09
 extra:
   author: Ondřej Profant
   comments: true
-  img: pirati-tym.png
+  img: pirati-tym.jpg
   layout: post
 taxonomies:
   categories:

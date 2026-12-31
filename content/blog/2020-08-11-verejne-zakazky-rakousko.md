@@ -5,7 +5,7 @@ date: 2020-08-11
 extra:
   author: Ondřej Profant
   comments: true
-  img: bbg2.png
+  img: bbg2.jpg
   layout: post
 taxonomies:
   categories:

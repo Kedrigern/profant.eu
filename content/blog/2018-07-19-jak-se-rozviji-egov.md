@@ -5,7 +5,7 @@ date: 2018-07-19
 extra:
   author: Ondřej Profant
   comments: true
-  img: projev-egov.png
+  img: projev-egov.jpg
   layout: video
   video: https://www.youtube.com/embed/4-BvIsv_a_c
 taxonomies:

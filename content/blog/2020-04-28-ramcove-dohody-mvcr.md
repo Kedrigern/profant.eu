@@ -5,7 +5,7 @@ date: 2020-04-28
 extra:
   author: Ondřej Profant
   comments: true
-  img: vendor-lock-in-case-study.png
+  img: vendor-lock-in-case-study.jpg
   layout: post
 taxonomies:
   categories:
