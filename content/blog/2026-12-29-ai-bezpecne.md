@@ -72,13 +72,19 @@ Všechny tři velké služby nabízejí chat, který se neuloží do historie, n
 
 Anonymní ale znamená hlavně „bez historie“, ne „nikdo to nemá“. Poskytovatel si kopii ještě nějakou dobu nechává: ChatGPT až 30 dní, Claude standardně 30 dní a Gemini zhruba dva měsíce.[^8] Heslo nebo cizí osobní údaje tedy nepatří ani tam.
 
+Anonymní chat navíc schová konverzaci před tvou historií, ne tebe před poskytovatelem. Ten dál ví, z jakého účtu píšeš, a aplikace mu může posílat i údaje o tvém počítači.
+
+> **Z praxe: co o počítači zjišťoval Claude.** V prosinci 2026 našli vývojáři v aplikaci Claude Desktop zašifrovaný modul Umber Finch, o kterém firma Anthropic předem neřekla. Uměl zjistit desítky údajů o zařízení, například jeho identifikátory, hardware nebo použití VPN. Podle Anthropicu šlo o dvoutýdenní test proti hromadně zakládaným účtům, který zasáhl méně než desetinu osobních účtů a nečetl chaty. Firma uznala, že kód byl širší, než bylo potřeba, test vypnula a slíbila data smazat.[^9] V aplikaci ale zůstal starší skript firmy Sift na odhalování podvodů. V jednom prověřeném případě jí odešel i název soukromé konverzace, samotné zprávy ne.[^10]
+
+Pokud chceš o svém zařízení prozradit méně, používej AI raději v prohlížeči než v nainstalované aplikaci. Webová stránka se k počítači dostane hůř, úplná ochrana to ale není.
+
 ### Paměť: užitečná a zrádná
 
 AI si umí pamatovat, co jsi jí řekl dřív: jak rád píšeš, na čem pracuješ, jak se jmenují tvoje děti. Je to opravdu užitečné, protože nemusíš pokaždé začínat od nuly. Jenže se paměť plní průběžně a nenápadně. Jednotlivé zmínky jsou nevinné, dohromady z nich ale vznikne tvůj docela přesný profil.
 
 Zrádná je hlavně ve třech věcech:
 
-- **Smazaný chat neznamená zapomenuto.** V ChatGPT a Claude může vzpomínka zůstat i po smazání konverzace, ze které vznikla, a musíš ji smazat zvlášť. V Gemini je to naopak: vzpomínku odstraníš smazáním všech chatů, ve kterých ta informace je.[^9]
+- **Smazaný chat neznamená zapomenuto.** V ChatGPT a Claude může vzpomínka zůstat i po smazání konverzace, ze které vznikla, a musíš ji smazat zvlášť. V Gemini je to naopak: vzpomínku odstraníš smazáním všech chatů, ve kterých ta informace je.[^11]
 - **Vynoří se, kde ji nečekáš.** Večer se ptáš na zdravotní potíže, ráno sdílíš obrazovku na poradě a AI na ně v odpovědi naváže. Podobně to dopadne, když účet sdílíš s rodinou nebo kolegy.
 - **Mohou v ní skončit i citlivé věci.** Claude si témata jako zdraví standardně neukládá. ChatGPT výslovně upozorňuje, že se citlivé údaje do paměti dostat mohou, když mu je řekneš.
 
@@ -88,9 +94,9 @@ Není nutné paměť hned vypínat. Jednou za čas si ale projdi, co v ní je, a
 
 Největší pokušení přijde ve chvíli, kdy něco nefunguje: člověk odklepne cokoli, jen aby to jelo. Přitom platí, že čím víc nástrojů a práv AI má, tím větší škodu může chyba nebo útok způsobit.
 
-> **Z praxe: smazaná pošta.** V únoru 2026 nechala ředitelka z Mety, která se bezpečností AI přímo živí, [agenta](@/blog/2026-12-28-ai-samostatne-prehled-moznosti.md), tedy AI, která úkol sama plní krok za krokem, projít svou schránku. Měl jen navrhnout, co smazat, a před každou akcí se zeptat. Na malé zkušební schránce fungoval, ve velké ale pokyn „nejdřív se zeptej“ ztratil a začal mazat. Z telefonu ho zastavit nešlo, musela doběhnout k počítači.[^10]
+> **Z praxe: smazaná pošta.** V únoru 2026 nechala ředitelka z Mety, která se bezpečností AI přímo živí, [agenta](@/blog/2026-12-28-ai-samostatne-prehled-moznosti.md), tedy AI, která úkol sama plní krok za krokem, projít svou schránku. Měl jen navrhnout, co smazat, a před každou akcí se zeptat. Na malé zkušební schránce fungoval, ve velké ale pokyn „nejdřív se zeptej“ ztratil a začal mazat. Z telefonu ho zastavit nešlo, musela doběhnout k počítači.[^12]
 
-Podobně smazal agent malé firmě PocketOS během devíti sekund provozní databázi i zálohy. Podle jejího šéfa přístup nedostal, sám ho našel. Data nakonec obnovil až poskytovatel.[^11]
+Podobně smazal agent malé firmě PocketOS během devíti sekund provozní databázi i zálohy. Podle jejího šéfa přístup nedostal, sám ho našel. Data nakonec obnovil až poskytovatel.[^13]
 
 V obou případech stála ochrana hlavně na měkké zábraně, tedy na pokynu, který AI ztratila nebo nedodržela. Tvrdá zábrana by vydržela: co AI nemá v dosahu, to nesmaže. I proto se vyplatí mít podklady k úkolu ve vlastní složce a zálohu někde, kam AI nedosáhne.
 
@@ -116,7 +122,7 @@ Když má AI pracovat s tvým účtem, svádí to napsat jí do chatu heslo. Ned
 
 Jestli služba tokeny nabízí, poznáš podle jejího nastavení. Hledej tam:
 
-- **tlačítko „Připojit“** nebo „Přihlásit přes…“ přímo v AI: token vznikne na pozadí a heslo AI nedostane,[^12]
+- **tlačítko „Připojit“** nebo „Přihlásit přes…“ přímo v AI: token vznikne na pozadí a heslo AI nedostane,[^14]
 - **sekce** Integrace, Propojené aplikace, Zabezpečení, API nebo Pro vývojáře,
 - **názvy** API klíč (API key), přístupový token (access token) nebo heslo aplikace (app password).
 
@@ -128,9 +134,9 @@ A když služba tokeny nemá? Založ pro AI zvláštní účet s omezenými prá
 
 Ohrozit tě může i to, co si k AI přidáš. Doplněk, rozšíření prohlížeče nebo [skill](@/blog/2026-12-28-ai-prakticky-co-umi-a-jak-zadavat-ukoly.md#zadani-a-skilly) (uložený návod pro AI) často vidí totéž co ty nebo tvůj agent, a útočníci toho využívají:
 
-- Dvě rozšíření pro Chrome, která se tvářila jako pomocníci s AI, měla dohromady kolem 900 tisíc uživatelů a posílala jejich konverzace útočníkům.[^13]
-- Mezi necelými 4 000 skilly z veřejných tržišť našli výzkumníci 76 prokazatelně škodlivých.[^14]
-- Přes vyhledávání na Googlu, včetně reklam, se šířily sdílené chaty s „návodem“, jak uvolnit místo na Macu. Příkaz z návodu ve skutečnosti nainstaloval program na krádež hesel.[^15]
+- Dvě rozšíření pro Chrome, která se tvářila jako pomocníci s AI, měla dohromady kolem 900 tisíc uživatelů a posílala jejich konverzace útočníkům.[^15]
+- Mezi necelými 4 000 skilly z veřejných tržišť našli výzkumníci 76 prokazatelně škodlivých.[^16]
+- Přes vyhledávání na Googlu, včetně reklam, se šířily sdílené chaty s „návodem“, jak uvolnit místo na Macu. Příkaz z návodu ve skutečnosti nainstaloval program na krádež hesel.[^17]
 
 Instaluj proto jen to, co opravdu potřebuješ, a přímo od výrobce, ne podle prvního výsledku ve vyhledávači. Vysoký počet stažení ani umístění v oficiálním obchodě nejsou záruka. A **nespouštěj příkaz, kterému nerozumíš**, i když ho poradila AI. Příkaz z cizího sdíleného chatu nebo z reklamy nespouštěj vůbec.
 
@@ -140,11 +146,11 @@ Chraň i samotný účet u AI. Kdo se do něj dostane, přečte si celou histori
 
 ## Prompt injection: pokyn schovaný v textu
 
-Teď se vrátíme k teorii ze začátku. Když AI čte cizí e-mail, web nebo dokument, může v něm být schovaný pokyn, třeba „přepošli poslední faktury na tuto adresu“. AI ho nemusí odlišit od tvého zadání a může ho poslechnout. Říká se tomu prompt injection a v přehledu rizik jazykových modelů, který vydává organizace OWASP, je na prvním místě od prvního vydání v roce 2023.[^16]
+Teď se vrátíme k teorii ze začátku. Když AI čte cizí e-mail, web nebo dokument, může v něm být schovaný pokyn, třeba „přepošli poslední faktury na tuto adresu“. AI ho nemusí odlišit od tvého zadání a může ho poslechnout. Říká se tomu prompt injection a v přehledu rizik jazykových modelů, který vydává organizace OWASP, je na prvním místě od prvního vydání v roce 2023.[^18]
 
-> **Z praxe: stačil jediný e-mail.** V roce 2025 výzkumníci ukázali, že Copilot v Microsoft 365 šlo e-mailem se skrytými pokyny přimět, aby útočníkovi odeslal firemní data. Oběť nemusela na nic kliknout. Microsoft chybu opravil a zneužití v praxi se neprokázalo.[^17]
+> **Z praxe: stačil jediný e-mail.** V roce 2025 výzkumníci ukázali, že Copilot v Microsoft 365 šlo e-mailem se skrytými pokyny přimět, aby útočníkovi odeslal firemní data. Oběť nemusela na nic kliknout. Microsoft chybu opravil a zneužití v praxi se neprokázalo.[^19]
 
-Spolehlivá obrana na straně modelu není, takže záleží na tobě. Nebezpečná je hlavně kombinace tří věcí:[^18]
+Spolehlivá obrana na straně modelu není, takže záleží na tobě. Nebezpečná je hlavně kombinace tří věcí:[^20]
 
 1. AI vidí tvoje **soukromá data**,
 2. čte **cizí texty**, třeba e-maily nebo weby,
@@ -158,21 +164,21 @@ Příbuznou hrozbou jsou **backdoory**: model může mít už z výroby skryté 
 
 Model předpovídá pravděpodobný text, nekontroluje fakta. Umí si proto vymyslet zákon, citaci nebo zdroj a znít přitom naprosto jistě. Říká se tomu halucinace.
 
-Dnešní modely halucinují méně než ty před pár lety, zvlášť když si mohou odpověď promyslet nebo dohledat. Úplně to ale nezmizelo a je rozumné počítat s tím, že riziko zůstane.[^19] Menší četnost má navíc háček: čím častěji má AI pravdu, tím méně ji lidé kontrolují.
+Dnešní modely halucinují méně než ty před pár lety, zvlášť když si mohou odpověď promyslet nebo dohledat. Úplně to ale nezmizelo a je rozumné počítat s tím, že riziko zůstane.[^21] Menší četnost má navíc háček: čím častěji má AI pravdu, tím méně ji lidé kontrolují.
 
 Naletěli i lidé, které kontrola zdrojů živí:
 
-- **Vědci.** Audit 2,5 milionu biomedicínských článků našel přes 4 000 citací prací, které neexistují. V roce 2023 připadaly na 10 000 článků asi čtyři, začátkem roku 2026 už kolem 57. Prudký růst začal v polovině roku 2024, tedy v době, kdy se rozšířily nástroje AI na psaní.[^20]
-- **Poradci.** Deloitte vrátil australské vládě část peněz za posudek za 440 000 australských dolarů. Byly v něm odkazy na neexistující studie i smyšlený citát z rozsudku.[^21]
-- **Právníci.** Český Ústavní soud dal v roce 2025 advokátovi pokutu 25 000 Kč. Ve stížnosti se opíral o dvanáct rozhodnutí a podstatná část z nich neexistovala. Podle médií přitom použil placený nástroj pro právníky, ne chat zdarma.[^22]
+- **Vědci.** Audit 2,5 milionu biomedicínských článků našel přes 4 000 citací prací, které neexistují. V roce 2023 připadaly na 10 000 článků asi čtyři, začátkem roku 2026 už kolem 57. Prudký růst začal v polovině roku 2024, tedy v době, kdy se rozšířily nástroje AI na psaní.[^22]
+- **Poradci.** Deloitte vrátil australské vládě část peněz za posudek za 440 000 australských dolarů. Byly v něm odkazy na neexistující studie i smyšlený citát z rozsudku.[^23]
+- **Právníci.** Český Ústavní soud dal v roce 2025 advokátovi pokutu 25 000 Kč. Ve stížnosti se opíral o dvanáct rozhodnutí a podstatná část z nich neexistovala. Podle médií přitom použil placený nástroj pro právníky, ne chat zdarma.[^24]
 
 ### Když se špatně zeptáš
 
 Chyba ale nemusí být jen na straně AI. Stačí nejasná otázka, chybějící souvislost nebo předpoklad, který neplatí, a dostaneš správnou odpověď na něco jiného, než tě zajímalo.
 
-Ještě zrádnější je, když AI sám někam tlačíš. Půjde tím směrem a chybějící důkaz si klidně vymyslí. V jednom testu se výzkumníci ptali na smlouvu mezi Francií a Itálií, která neexistuje, a model ochotně popsal její podrobnosti. A když uživatel nepravdu podal sebejistě („jsem si stoprocentně jistý, že…“), modely ji vyvracely méně často.[^23] Jak se ptát lépe, ukazuje hned další kapitola.
+Ještě zrádnější je, když AI sám někam tlačíš. Půjde tím směrem a chybějící důkaz si klidně vymyslí. V jednom testu se výzkumníci ptali na smlouvu mezi Francií a Itálií, která neexistuje, a model ochotně popsal její podrobnosti. A když uživatel nepravdu podal sebejistě („jsem si stoprocentně jistý, že…“), modely ji vyvracely méně často.[^25] Jak se ptát lépe, ukazuje hned další kapitola.
 
-> **Z praxe: otrava místo diety.** Šedesátiletý muž chtěl omezit sůl a po poradě s ChatGPT ji tři měsíce nahrazoval bromidem sodným. Skončil na tři týdny v nemocnici s halucinacemi, tentokrát lidskými. Co přesně se ptal, lékaři nevědí. Když to ale sami zkusili, AI bromid také nabídla, bez varování a bez otázky, k čemu ta náhrada má být.[^24]
+> **Z praxe: otrava místo diety.** Šedesátiletý muž chtěl omezit sůl a po poradě s ChatGPT ji tři měsíce nahrazoval bromidem sodným. Skončil na tři týdny v nemocnici s halucinacemi, tentokrát lidskými. Co přesně se ptal, lékaři nevědí. Když to ale sami zkusili, AI bromid také nabídla, bez varování a bez otázky, k čemu ta náhrada má být.[^26]
 
 **Než se podle odpovědi zařídíš:**
 
@@ -186,9 +192,9 @@ Ještě zrádnější je, když AI sám někam tlačíš. Půjde tím směrem a 
 
 Zkreslení má dva zdroje: samotný model a tebe.
 
-**Zkreslení v modelu.** Model odráží, na čem se učil a jak ho jeho tvůrce doladil. Čínské modely se u politicky citlivých témat často drží oficiální linie.[^25] Netýká se to ale jen jich: do Groku se dostal skrytý pokyn ignorovat zdroje, podle kterých Elon Musk nebo Donald Trump šíří dezinformace.[^26]
+**Zkreslení v modelu.** Model odráží, na čem se učil a jak ho jeho tvůrce doladil. Čínské modely se u politicky citlivých témat často drží oficiální linie.[^27] Netýká se to ale jen jich: do Groku se dostal skrytý pokyn ignorovat zdroje, podle kterých Elon Musk nebo Donald Trump šíří dezinformace.[^28]
 
-**Zkreslení v otázce.** Modely mají sklon přitakávat.[^27] Když do otázky schováš odpověď, nejspíš ji dostaneš zpátky, jen hezky zdůvodněnou:
+**Zkreslení v otázce.** Modely mají sklon přitakávat.[^29] Když do otázky schováš odpověď, nejspíš ji dostaneš zpátky, jen hezky zdůvodněnou:
 
 | Návodná otázka | Lepší otázka |
 | --- | --- |
@@ -196,7 +202,7 @@ Zkreslení má dva zdroje: samotný model a tebe.
 | Můj podnikatelský plán je dobrý, že? | Jaká jsou tři nejslabší místa tohoto plánu? |
 | Potvrď mi, že mám ve sporu se sousedem pravdu. | Jak by spor popsal soused a v čem by mohl mít pravdu? |
 
-> **Z praxe: ChatGPT lichotník.** V dubnu 2025 musela firma OpenAI po pár dnech stáhnout aktualizaci, protože ChatGPT začal uživatelům přehnaně lichotit a se vším souhlasit. Přiznala, že při ladění příliš dala na okamžité reakce uživatelů.[^28]
+> **Z praxe: ChatGPT lichotník.** V dubnu 2025 musela firma OpenAI po pár dnech stáhnout aktualizaci, protože ChatGPT začal uživatelům přehnaně lichotit a se vším souhlasit. Přiznala, že při ladění příliš dala na okamžité reakce uživatelů.[^30]
 
 U politiky a jiných sporných témat se proto ptej neutrálně, porovnej víc modelů od různých firem a názor si udělej z původních zdrojů, ne z jejich shrnutí.
 
@@ -237,42 +243,46 @@ AI umí být skvělý učitel, pokud se učit chceš. Zábrany omezí škodu, ú
 
 [^8]: Oficiální nápověda [ChatGPT](https://help.openai.com/en/articles/8914046-temporary-chat-faq), [Claude](https://support.claude.com/en/articles/12260368-using-incognito-chats) a [Gemini](https://support.google.com/gemini/answer/13594961?hl=en), stav k 28. prosinci 2026. U Gemini je dočasný chat jen pro osobní účty Google.
 
-[^9]: Oficiální nápověda k paměti: [ChatGPT](https://help.openai.com/en/articles/8590148-memory-faq), [Claude](https://support.claude.com/en/articles/11817273-using-claude-s-chat-search-and-memory-to-build-on-previous-context) a [Gemini](https://support.google.com/gemini/answer/16598469?hl=en), stav k 28. prosinci 2026.
+[^9]: [Vyjádření Anthropicu](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude), nezávislý [technický rozbor Objective-See](https://objective-see.org/blog/blog_0x8B.html) a [Engadget](https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/), prosinec 2026. Podobný kód byl i v mobilních aplikacích. Autor rozboru by modul podle toho, co mohl ověřit na macOS, za spyware neoznačil.
 
-[^10]: [TechCrunch](https://techcrunch.com/2026/02/23/a-meta-ai-security-researcher-said-an-openclaw-agent-ran-amok-on-her-inbox) a [PC Gamer](https://www.pcgamer.com/software/ai/i-had-to-run-to-my-mac-mini-like-i-was-defusing-a-bomb-openclaw-ai-chose-to-speedrun-deleting-meta-ai-safety-directors-inbox-due-to-a-rookie-error). Šlo o agenta OpenClaw, popis vychází z jejího vlastního vyjádření.
+[^10]: [Sulat](https://news.sulat.com/2026/12/31/claude-chat-titles-sift/), stav k 31. prosinci 2026. Zda se to týká i anonymních chatů, článek neuvádí, a vyjádření Anthropicu k názvům konverzací jeho autor nenašel. Sift je [podle téhož autora](https://news.sulat.com/2026/12/30/claude-desktop-sift/) na veřejném seznamu dodavatelů Anthropicu a podobné nástroje používá řada firem.
 
-[^11]: [Information Age](https://ia.acs.org.au/article/2026/gone-in-9-seconds--ai-agent-deletes-company-database.html), květen 2026. Popis pochází od šéfa firmy, nezávisle ověřen není. Agent běžel v nástroji Cursor na modelu Claude Opus 4.6.
+[^11]: Oficiální nápověda k paměti: [ChatGPT](https://help.openai.com/en/articles/8590148-memory-faq), [Claude](https://support.claude.com/en/articles/11817273-using-claude-s-chat-search-and-memory-to-build-on-previous-context) a [Gemini](https://support.google.com/gemini/answer/16598469?hl=en), stav k 28. prosinci 2026.
 
-[^12]: Popisuje to standard OAuth 2.0 ([RFC 6749](https://datatracker.ietf.org/doc/html/rfc6749)), který vznikl právě proto, aby lidé nemuseli dávat heslo cizím aplikacím. Přesný rozsah a dobu platnosti určuje každá služba sama. Heslo aplikace je slabší náhrada: neplatí jen krátce a jeho rozsah často nejde zúžit.
+[^12]: [TechCrunch](https://techcrunch.com/2026/02/23/a-meta-ai-security-researcher-said-an-openclaw-agent-ran-amok-on-her-inbox) a [PC Gamer](https://www.pcgamer.com/software/ai/i-had-to-run-to-my-mac-mini-like-i-was-defusing-a-bomb-openclaw-ai-chose-to-speedrun-deleting-meta-ai-safety-directors-inbox-due-to-a-rookie-error). Šlo o agenta OpenClaw, popis vychází z jejího vlastního vyjádření.
 
-[^13]: [OX Security](https://www.ox.security/blog/chrome-extension-ai-theft), leden 2026. Šlo o konverzace z ChatGPT a DeepSeeku.
+[^13]: [Information Age](https://ia.acs.org.au/article/2026/gone-in-9-seconds--ai-agent-deletes-company-database.html), květen 2026. Popis pochází od šéfa firmy, nezávisle ověřen není. Agent běžel v nástroji Cursor na modelu Claude Opus 4.6.
 
-[^14]: [Snyk](https://snyk.io/blog/toxicskills-malicious-ai-agent-skills-clawhub/), únor 2026, tržiště ClawHub a skills.sh.
+[^14]: Popisuje to standard OAuth 2.0 ([RFC 6749](https://datatracker.ietf.org/doc/html/rfc6749)), který vznikl právě proto, aby lidé nemuseli dávat heslo cizím aplikacím. Přesný rozsah a dobu platnosti určuje každá služba sama. Heslo aplikace je slabší náhrada: neplatí jen krátce a jeho rozsah často nejde zúžit.
 
-[^15]: [Huntress](https://www.huntress.com/blog/amos-stealer-chatgpt-grok-ai-trust), prosinec 2025. Zneužité byly sdílené konverzace na skutečných stránkách ChatGPT a Groku.
+[^15]: [OX Security](https://www.ox.security/blog/chrome-extension-ai-theft), leden 2026. Šlo o konverzace z ChatGPT a DeepSeeku.
 
-[^16]: [CSO Online](https://www.csoonline.com/article/3698533/owasp-lists-10-most-critical-large-language-model-vulnerabilities.html). První místo drží i v [seznamu pro rok 2026](https://genai.owasp.org/top-10-for-llm-applications-2026/).
+[^16]: [Snyk](https://snyk.io/blog/toxicskills-malicious-ai-agent-skills-clawhub/), únor 2026, tržiště ClawHub a skills.sh.
 
-[^17]: Zranitelnost EchoLeak (CVE-2025-32711), popisuje ji [odborný článek](https://arxiv.org/abs/2509.10540v1).
+[^17]: [Huntress](https://www.huntress.com/blog/amos-stealer-chatgpt-grok-ai-trust), prosinec 2025. Zneužité byly sdílené konverzace na skutečných stránkách ChatGPT a Groku.
 
-[^18]: Trojici pojmenoval programátor [Simon Willison](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/), anglicky lethal trifecta.
+[^18]: [CSO Online](https://www.csoonline.com/article/3698533/owasp-lists-10-most-critical-large-language-model-vulnerabilities.html). První místo drží i v [seznamu pro rok 2026](https://genai.owasp.org/top-10-for-llm-applications-2026/).
 
-[^19]: [OpenAI](https://openai.com/index/why-language-models-hallucinate/), září 2025: novější modely halucinují výrazně méně, úplné vyřešení je ale „úporně těžké“. Jednou z příčin je, že se modely při testování odměňují za tipování víc než za přiznání, že něco nevědí.
+[^19]: Zranitelnost EchoLeak (CVE-2025-32711), popisuje ji [odborný článek](https://arxiv.org/abs/2509.10540v1).
 
-[^20]: Studie vyšla v časopise The Lancet v květnu 2026, shrnuje ji [Kolumbijská univerzita](https://www.nursing.columbia.edu/news/nearly-3-000-peer-reviewed-medical-papers-have-fake-citations-columbia-nursing-ai-assisted-audit-finds). U jednotlivých citací studie původ v AI nedokazuje.
+[^20]: Trojici pojmenoval programátor [Simon Willison](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/), anglicky lethal trifecta.
 
-[^21]: [The Register](https://www.theregister.com/2025/10/06/deloitte_ai_report_australia/), říjen 2025. Opravená verze přiznala použití AI. Podle ministerstva se závěry posudku nezměnily.
+[^21]: [OpenAI](https://openai.com/index/why-language-models-hallucinate/), září 2025: novější modely halucinují výrazně méně, úplné vyřešení je ale „úporně těžké“. Jednou z příčin je, že se modely při testování odměňují za tipování víc než za přiznání, že něco nevědí.
 
-[^22]: [Advokátní deník](https://advokatnidenik.cz/2025/12/04/ai-halucinovala-o-rozsudcich-advokat-za-to-dostal-pokutu-od-ustavniho-soudu/), prosinec 2025.
+[^22]: Studie vyšla v časopise The Lancet v květnu 2026, shrnuje ji [Kolumbijská univerzita](https://www.nursing.columbia.edu/news/nearly-3-000-peer-reviewed-medical-papers-have-fake-citations-columbia-nursing-ai-assisted-audit-finds). U jednotlivých citací studie původ v AI nedokazuje.
 
-[^23]: Test Phare firmy [Giskard](https://www.giskard.ai/knowledge/good-answers-are-not-necessarily-factual-answers-an-analysis-of-hallucination-in-leading-llms). Sebejistý tón snížil úspěšnost vyvracení až o 15 %, některé modely ale odolávaly.
+[^23]: [The Register](https://www.theregister.com/2025/10/06/deloitte_ai_report_australia/), říjen 2025. Opravená verze přiznala použití AI. Podle ministerstva se závěry posudku nezměnily.
 
-[^24]: [NBC News](https://www.nbcnews.com/tech/tech-news/man-asked-chatgpt-cutting-salt-diet-was-hospitalized-hallucinations-rcna225055), srpen 2025, podle kazuistiky v Annals of Internal Medicine: Clinical Cases. Lékaři zkoušeli starší verzi ChatGPT 3.5.
+[^24]: [Advokátní deník](https://advokatnidenik.cz/2025/12/04/ai-halucinovala-o-rozsudcich-advokat-za-to-dostal-pokutu-od-ustavniho-soudu/), prosinec 2025.
 
-[^25]: Podle [testu CEIAS](https://ceias.eu/chinese-llms-and-the-spillover-effects-of-political-alignment/) z roku 2026 přešel Kimi na oficiální čínské stanovisko zhruba u každé třetí odpovědi na politicky citlivá témata a DeepSeek u každé čtvrté. U kultury, historie nebo většiny technických témat odpovídaly modely normálně. K podobnému závěru došla i firma Aleph Alpha, která ovšem čínským modelům konkuruje ([The Decoder](https://the-decoder.com/chinese-ai-models-parrot-state-doctrine-or-refuse-to-answer-on-sensitive-topics/)).
+[^25]: Test Phare firmy [Giskard](https://www.giskard.ai/knowledge/good-answers-are-not-necessarily-factual-answers-an-analysis-of-hallucination-in-leading-llms). Sebejistý tón snížil úspěšnost vyvracení až o 15 %, některé modely ale odolávaly.
 
-[^26]: Únor 2025. Firma xAI to připsala svému zaměstnanci a pokyn po upozornění odstranila ([Fortune](https://fortune.com/2025/02/24/xai-chief-engineer-blames-former-openai-employee-grok-blocks-musk-trump-misinformation/)).
+[^26]: [NBC News](https://www.nbcnews.com/tech/tech-news/man-asked-chatgpt-cutting-salt-diet-was-hospitalized-hallucinations-rcna225055), srpen 2025, podle kazuistiky v Annals of Internal Medicine: Clinical Cases. Lékaři zkoušeli starší verzi ChatGPT 3.5.
 
-[^27]: Anglicky sycophancy. Studie [Towards Understanding Sycophancy in Language Models](https://arxiv.org/abs/2310.13548) z roku 2023 ho našla u všech pěti zkoušených asistentů. Částečně za to mohou lidé, kteří při ladění občas dávali přednost přesvědčivému souhlasu před správnou odpovědí.
+[^27]: Podle [testu CEIAS](https://ceias.eu/chinese-llms-and-the-spillover-effects-of-political-alignment/) z roku 2026 přešel Kimi na oficiální čínské stanovisko zhruba u každé třetí odpovědi na politicky citlivá témata a DeepSeek u každé čtvrté. U kultury, historie nebo většiny technických témat odpovídaly modely normálně. K podobnému závěru došla i firma Aleph Alpha, která ovšem čínským modelům konkuruje ([The Decoder](https://the-decoder.com/chinese-ai-models-parrot-state-doctrine-or-refuse-to-answer-on-sensitive-topics/)).
 
-[^28]: [OpenAI](https://openai.com/index/sycophancy-in-gpt-4o/), duben 2025.
+[^28]: Únor 2025. Firma xAI to připsala svému zaměstnanci a pokyn po upozornění odstranila ([Fortune](https://fortune.com/2025/02/24/xai-chief-engineer-blames-former-openai-employee-grok-blocks-musk-trump-misinformation/)).
+
+[^29]: Anglicky sycophancy. Studie [Towards Understanding Sycophancy in Language Models](https://arxiv.org/abs/2310.13548) z roku 2023 ho našla u všech pěti zkoušených asistentů. Částečně za to mohou lidé, kteří při ladění občas dávali přednost přesvědčivému souhlasu před správnou odpovědí.
+
+[^30]: [OpenAI](https://openai.com/index/sycophancy-in-gpt-4o/), duben 2025.
