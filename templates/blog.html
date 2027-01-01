@@ -25,8 +25,9 @@
             {% if page.date | date(format="%Y") != "2000" %}
             <div class="card mb-4 blog-post-card border-0 shadow-sm">
                 <div class="row g-0">
-                    <div class="col-md-4">
+                    <div class="col-md-4 position-relative">
                         {% if page.extra.img %}
+                        {% include "partials/stuzka.html" %}
                         {# Fotky (JPEG) se do výpisu zmenší. PNG grafika zůstává, zmenšením by většinou narostla. #}
                         {% if page.extra.img is matching(pat="(?i)[.]jpe?g$") %}
                         {% set nahled = resize_image(path="static/assets/img/posts/" ~ page.extra.img, width=640, height=2000, op="fit", quality=80) %}

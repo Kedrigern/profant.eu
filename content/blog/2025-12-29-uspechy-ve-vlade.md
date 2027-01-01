@@ -12,6 +12,7 @@ taxonomies:
   tags:
   - Egovernment
   - Digitalizace
+  - Střípky z vlády
 title: "Digitalizace 2022–2024: Od resortismu k systémové architektuře"
 ---
 

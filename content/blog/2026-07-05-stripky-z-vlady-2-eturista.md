@@ -8,10 +8,11 @@ extra:
 taxonomies:
   categories:
   tags:
+  - Střípky z vlády
 title: "Střípky z vlády 2: eTurista"
 ---
 
-V letech 2022–2024 jsem zastával roli náměstka vicepremiéra pro digitalizaci. V této sérii se pokusím poodhalit nějaké ty historky z pozadí fungování státního kolosu. nes se podíváme na eTuristu, Národní plán obnovy a na to, jak se z docela rozumné digitalizační myšlenky může stát politicko-legislativní problém.
+V letech 2022–2024 jsem zastával roli náměstka vicepremiéra pro digitalizaci. V této sérii se pokusím poodhalit nějaké ty historky z pozadí fungování státního kolosu. Dnes se podíváme na eTuristu, Národní plán obnovy a na to, jak se z docela rozumné digitalizační myšlenky může stát politicko-legislativní problém.
 
 <!-- more -->
 

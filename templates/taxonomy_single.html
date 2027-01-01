@@ -13,8 +13,9 @@
             {% for page in paginator.pages %}
             <div class="card mb-4 border-0 shadow-sm blog-post-card">
                 <div class="row g-0">
-                    <div class="col-md-4">
+                    <div class="col-md-4 position-relative">
                         {% if page.extra.img %}
+                        {% include "partials/stuzka.html" %}
                         {# Fotky (JPEG) se do výpisu zmenší. PNG grafika zůstává, zmenšením by většinou narostla. #}
                         {% if page.extra.img is matching(pat="(?i)[.]jpe?g$") %}
                         {% set nahled = resize_image(path="static/assets/img/posts/" ~ page.extra.img, width=640, height=2000, op="fit", quality=80) %}
@@ -31,7 +32,7 @@
                     <div class="col-md-8">
                         <div class="card-body">
                             <h5 class="card-title">
-                                <a href="{{ page.permalink }}" class="text-decoration-none text-dark stretched-link">{{ page.title }}</a>
+                                <a href="{{ page.permalink }}" class="text-decoration-none text-body-emphasis stretched-link">{{ page.title }}</a>
                             </h5>
                             <p class="card-text text-muted small">
                                 <i class="fa fa-calendar me-1"></i> {{ page.date | date(format="%d. %m. %Y") }}
@@ -58,7 +59,7 @@
                     {% endif %}
 
                     <li class="page-item disabled">
-                        <span class="page-link text-dark">Strana {{ paginator.current_index }} z {{ paginator.number_pagers }}</span>
+                        <span class="page-link text-body-emphasis">Strana {{ paginator.current_index }} z {{ paginator.number_pagers }}</span>
                     </li>
 
                     {% if paginator.next %}

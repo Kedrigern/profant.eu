@@ -1,0 +1,25 @@
+# Seznam textů série Střípky z vlády, zobrazuje se nad a pod každým článkem s tímto štítkem.
+# Texty na sebe nenavazují, proto bez číslování, řazené podle data vydání.
+# stuzka: true přidá na titulní obrázek štítek s názvem série.
+nazev: Střípky z vlády
+stitek: Střípky z vlády
+cislovat: false
+dily:
+  - nazev: "Digitalizace 2022–2024"
+    popis: od resortismu k systémové architektuře
+    soubor: blog/2025-12-29-uspechy-ve-vlade.md
+    stuzka: true
+  - nazev: Fediverse
+    popis: proč stát nemá vlastní Mastodon
+    soubor: blog/2026-03-06-stripky-z-vlady-1.md
+    stuzka: true
+  - nazev: eTurista
+    popis: jak se z rozumné myšlenky stal politický problém
+    soubor: blog/2026-07-05-stripky-z-vlady-2-eturista.md
+    stuzka: true
+  - nazev: Babiš, NÚKIB a kybernetická bezpečnost
+    popis: co ukázal útok na ministerstvo vnitra
+    soubor: blog/2026-12-13-babis-nukib-kyberbezpecnost.md
+  - nazev: Evropa nesmí být digitálním vazalem
+    popis: stát, americké firmy a otevřený software
+    soubor: blog/2027-01-01-evropa-digitalni-vazal.md

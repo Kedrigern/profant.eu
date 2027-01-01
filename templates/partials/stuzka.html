@@ -1,0 +1,5 @@
+{# Štítek série v rohu titulního obrázku, jen u dílů se "stuzka: true". Obrázek samotný zůstává beze změny. #}
+{% set serie_stuzka = load_data(path="data/serie-stripky-z-vlady.yaml") %}
+{% for dil in serie_stuzka.dily %}
+{% if dil.stuzka is defined and dil.stuzka and dil.soubor == page.relative_path %}<span class="serie-stuzka">{{ serie_stuzka.nazev }}</span>{% endif %}
+{% endfor %}

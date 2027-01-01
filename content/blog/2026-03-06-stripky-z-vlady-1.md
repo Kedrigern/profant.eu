@@ -10,6 +10,7 @@ taxonomies:
   - Vlada
   tags:
   - Fediverse
+  - Střípky z vlády
 title: "Střípky z vlády 1: Fediverse"
 ---
 

@@ -26,7 +26,8 @@
                 </header>
 
                 {% if page.extra.img %}
-                <figure class="mb-4">
+                <figure class="mb-4 position-relative">
+                    {% include "partials/stuzka.html" %}
                     <img class="img-fluid rounded shadow-sm w-100" src="{{ get_url(path="assets/img/posts/" ~ page.extra.img) }}" alt="{{ page.title }}">
                 </figure>
                 {% endif %}

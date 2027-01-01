@@ -13,6 +13,7 @@ taxonomies:
   - Evropská unie
   - soukromí
   - open source
+  - Střípky z vlády
 title: "Evropa nesmí být digitálním vazalem"
 ---
 

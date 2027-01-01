@@ -12,6 +12,7 @@ taxonomies:
     - bezpečnost
     - NÚKIB
     - veřejná správa
+    - Střípky z vlády
 title: "Babiš, NÚKIB a kybernetická bezpečnost"
 ---
 
