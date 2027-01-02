@@ -133,7 +133,7 @@ Spojence tím neztratíme. Budeme jen chtít totéž, co by na našem místě ch
 
 [^4]: [Nizozemský statistický úřad](https://longreads.cbs.nl/dutch-trade-in-facts-and-figures-2026/international-trade-in-goods/), pořadí za rok 2024. Skoro polovinu vývozu tvoří zboží, které zemí jen prochází a znovu se vyváží.
 
-[^5]: Součet pokut uvádí [irský úřad pro ochranu údajů](https://dataprotection.ie/en/dpc-guidance/decisions/fines), zaplacenou částku [Irish Times](https://www.irishtimes.com/business/2026/09/22/explainer-why-it-may-take-years-for-google-to-pay-its-latest-irish-fine/), září 2026. Velkou část pokut firmy napadly u soudu. Nejde jen o americké firmy, 530 milionů připadá na čínský TikTok ([RTÉ](https://www.rte.ie/news/2026/0121/1554183-data-breach-fines)).
+[^5]: Součet pokut uvádí [irský úřad pro ochranu údajů](https://dataprotection.ie/en/dpc-guidance/decisions/fines), zaplacenou částku [Irish Times](https://www.irishtimes.com/business/2026/09/22/explainer-why-it-may-take-years-for-google-to-pay-its-latest-irish-fine/), září 2026. Velkou část pokut firmy napadly u soudu. Nejde jen o americké firmy, čínský TikTok dostal dvě pokuty za celkem 875 milionů.
 
 [^6]: Vlastní výpočet z [výsledků Mety za rok 2023](https://investor.atmeta.com/investor-news/press-release-details/2024/Meta-Reports-Fourth-Quarter-and-Full-Year-2023-Results-Initiates-Quarterly-Dividend/default.aspx): tržby 134,9 miliardy dolarů, čistý zisk 39,1 miliardy. GDPR dovoluje pokutu až do 4 % celosvětového ročního obratu.
 
